@@ -1,0 +1,14 @@
+# Lab handout from the professor. Kept locally, not published.
+lab/Hadoop-3.4.1-Installation.docx
+# Course datasets used for local runs. rfc is public but large; blood is
+# licensed for research use in this class only and never leaves cssmpi.
+rfc/
+blood/
+# Build outputs
+src/mapreduce/mapper
+src/mapreduce/reducer
+src/mpi/invertedindexes
+# make's built-in %: %.sh rule turns all.sh into this when "all" is the goal
+src/mapreduce/all
+src/java/**/*.class
+src/java/**/*.jar
