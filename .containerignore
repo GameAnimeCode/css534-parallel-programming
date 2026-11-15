@@ -1,6 +1,8 @@
 # Build context for assignments/*/cluster/compose.yaml, which builds from the
-# repository root so the node image can reuse .devcontainer/install-mpich121.sh.
+# repository root so the node images can reuse the .devcontainer install scripts.
 # Everything else stays out of the context.
 *
 !.devcontainer/install-mpich121.sh
 !assignments/*/cluster/hostfile
+!.devcontainer/install-java-hadoop.sh
+!assignments/a3-invertedindex-hadoop-mpi/cluster/hadoop
