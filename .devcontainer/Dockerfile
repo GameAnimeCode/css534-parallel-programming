@@ -12,8 +12,7 @@ RUN dnf config-manager addrepo --from-repofile https://cli.github.com/packages/r
   gh \
   python3 python3-pip \
   gcc-c++ make gdb \
-  java-25-openjdk-devel \
-  openssh-clients rsync \
+  openssh-clients rsync bc which \
   docker podman podman-compose \
   wget gnupg curl git \
   zsh tmux vim powerline powerline-fonts tmux-powerline vim-powerline && \
@@ -27,7 +26,20 @@ ENV PATH="/usr/apps/mpich121-x86_64/bin:${PATH}"
 ENV LD_LIBRARY_PATH="/usr/apps/mpich121-x86_64/lib"
 # hydra launches local ranks with fork; the cluster script passes a hostfile.
 ENV HYDRA_BOOTSTRAP=fork
-ENV JAVA_HOME=/usr/lib/jvm/java-25-openjdk
+
+# JDK 17 and Hadoop 3.4.1, the versions on cssmpi (see install-java-hadoop.sh).
+# Hadoop keeps its default configuration here, which is local (standalone)
+# mode: jobs run in one JVM on the local filesystem with no daemons. The
+# Program 3 cluster image carries the HDFS/YARN configuration instead.
+COPY install-java-hadoop.sh /tmp/install-java-hadoop.sh
+RUN /tmp/install-java-hadoop.sh && rm /tmp/install-java-hadoop.sh
+ENV JAVA_HOME=/usr/lib/jvm/temurin-17-jdk
+ENV HADOOP_HOME=/opt/hadoop-3.4.1
+ENV HADOOP_VERSION=3.4.1
+ENV PATH="${PATH}:${HADOOP_HOME}/bin:${HADOOP_HOME}/sbin"
+# The install doc's HADOOP_CLASSPATH="$(hadoop classpath)":./ written out,
+# since ENV cannot run a command.
+ENV HADOOP_CLASSPATH="${HADOOP_HOME}/etc/hadoop:${HADOOP_HOME}/share/hadoop/common/lib/*:${HADOOP_HOME}/share/hadoop/common/*:${HADOOP_HOME}/share/hadoop/hdfs:${HADOOP_HOME}/share/hadoop/hdfs/lib/*:${HADOOP_HOME}/share/hadoop/hdfs/*:${HADOOP_HOME}/share/hadoop/mapreduce/*:${HADOOP_HOME}/share/hadoop/yarn:${HADOOP_HOME}/share/hadoop/yarn/lib/*:${HADOOP_HOME}/share/hadoop/yarn/*:./"
 
 # Install and setup Quarto to render the markdown writeups to PDF.
 ARG QUARTO_VERSION=1.10.19
