@@ -114,7 +114,18 @@ Limits: the daemons run as root (your own user, under rootless podman), each nod
 
 ## Data
 
-The RFC set (169 files, 12 MB) comes from `~css534/prog3/java/mapreduce/invertedindexes/rfc`. The handout says not to copy it into your cssmpi home, so on cssmpi `~/prog3` links to the course copy instead. For local runs, keep a copy in a gitignored `rfc/` folder next to the code. Never copy the blood set off cssmpi; it is licensed for research use in this class only.
+The RFC set (169 files, 12 MB) comes from `~css534/prog3/java/mapreduce/invertedindexes/rfc`. The handout says not to copy it into your cssmpi home, so on cssmpi `~/prog3` links to the course copy instead. Locally, one copy lives in `rfc/` at the assignment root, and each code folder (`src/mapreduce`, `src/mpi`, `src/java/mapreduce`, `src/java/mpiJava`) has an `rfc` link to it, the same layout as the course directory. The scripts expect `./rfc`. Hadoop's `run.sh` copies it into HDFS, and the MPI versions read it straight from disk on every node. The data and the links are gitignored. To set it up:
+
+```bash
+cd assignments/a3-invertedindex-hadoop-mpi
+mkdir -p rfc
+../../.local/cssmpi-ssh.sh ssh 'tar -C ~css534/prog3/java/mapreduce/invertedindexes/rfc -cf - .' | tar -xf - -C rfc
+for d in src/mapreduce src/mpi src/java/mapreduce src/java/mpiJava; do
+  ln -sfn "$(realpath --relative-to=$d rfc)" $d/rfc
+done
+```
+
+Never copy the blood set off cssmpi; it is licensed for research use in this class only.
 
 ## Running on cssmpi
 

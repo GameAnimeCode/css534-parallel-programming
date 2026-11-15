@@ -1,9 +1,7 @@
 # Lab handout from the professor. Kept locally, not published.
 lab/Hadoop-3.4.1-Installation.docx
-# Course datasets used for local runs. rfc is public but large; blood is
-# licensed for research use in this class only and never leaves cssmpi.
-rfc/
-blood/
+# Course datasets for local runs.
+rfc
 # Build outputs
 src/mapreduce/mapper
 src/mapreduce/reducer
