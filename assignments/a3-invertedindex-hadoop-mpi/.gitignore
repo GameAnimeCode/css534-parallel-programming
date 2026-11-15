@@ -1,12 +1,17 @@
-# Lab handout from the professor. Kept locally, not published.
-lab/Hadoop-3.4.1-Installation.docx
-# Course datasets for local runs.
+# Handouts from the professor. Kept locally, not published.
+*.docx
+# Course datasets for local runs, and the links to them in each code folder.
 rfc
-# Build outputs
-src/mapreduce/mapper
-src/mapreduce/reducer
-src/mpi/invertedindexes
-# make's built-in %: %.sh rule turns all.sh into this when "all" is the goal
+# Build outputs, at any depth: C++ executables named after their source,
+# Java classes and jars.
+mapper
+reducer
+wordcount
+invertedindexes
+*.class
+*.jar
+# make's built-in %: %.sh rule turns all.sh into this when "all" is the goal.
+# lab/lab3b/all is a real course script, so only this one is ignored.
 src/mapreduce/all
-src/java/**/*.class
-src/java/**/*.jar
+# Run and build logs. Run logs contain cssmpi paths with the NetID.
+*.log
