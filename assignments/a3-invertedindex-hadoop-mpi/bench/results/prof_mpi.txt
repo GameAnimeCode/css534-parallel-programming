@@ -1,0 +1,2 @@
+exit 0
+problem with execution of PROF_DIR/cpp/mpi/invertedindexes  on  cssmpi12.uwb.edu:  [Errno 13] Permission denied 

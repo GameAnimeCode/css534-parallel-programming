@@ -1,0 +1,13 @@
+$ ./rfc_invertedindexing.sh 4
+rank[0]: input_path = ./rfc; keywords_path = ./rfc_keywords
+rank[0]: keyword = TCP
+rank[0]: keyword = UDP
+rank[0]: keyword = LAN
+rank[0]: keyword = PPP
+rank[0]: keyword = HDLC
+TCP	null rfc907.txt 1 rfc5065.txt 2 rfc1034.txt 5 rfc2895.txt 3 rfc3551.txt 6 rfc4861.txt 9 rfc894.txt 2 rfc5531.txt 3 rfc791.txt 12 rfc2460.txt 12 rfc922.txt 1 rfc1122.txt 221 rfc1044.txt 2 rfc5681.txt 83 rfc1939.txt 8 rfc5321.txt 10 rfc4941.txt 1 rfc2355.txt 2null rfc793.txt 278 rfc2741.txt 8 rfc2920.txt 9 rfc864.txt 5 rfc792.txt 3 rfc1155.txt 1 rfc1658.txt 1 rfc4456.txt 1 rfc868.txt 1 rfc866.txt 3 rfc2132.txt 11 rfc895.txt 2 rfc1035.txt 12 rfc1870.txt 1 rfc1184.txt 2 rfc1132.txt 2 rfc867.txt 3 rfc1356.txt 3null rfc862.txt 3 rfc5036.txt 58 rfc4862.txt 7 rfc1002.txt 38 rfc1042.txt 3 rfc2865.txt 10 rfc3550.txt 1 rfc1288.txt 2 rfc959.txt 5 rfc1772.txt 5 rfc1390.txt 2 rfc865.txt 3 rfc5734.txt 42 rfc2067.txt 1 rfc1001.txt 123 rfc3986.txt 2 rfc5730.txt 1 rfc5322.txt 1 rfc1055.txt 3 rfc6152.txt 1 rfc1188.txt 2 rfc1123.txt 41null rfc4271.txt 126 rfc3912.txt 3 rfc2289.txt 1 rfc1006.txt 24 rfc1191.txt 25 rfc1201.txt 2 rfc919.txt 1 rfc854.txt 10 rfc1213.txt 33 rfc863.txt 3 rfc1981.txt 18 rfc3801.txt 3
+UDP	null rfc3417.txt 12 rfc1034.txt 2 rfc2895.txt 3 rfc3551.txt 4 rfc3411.txt 2 rfc5531.txt 2 rfc791.txt 2 rfc2460.txt 8 rfc1122.txt 65 rfc2453.txt 2 rfc1542.txt 21null rfc1629.txt 1 rfc951.txt 11 rfc864.txt 4 rfc792.txt 3 rfc868.txt 1 rfc866.txt 3 rfc2132.txt 1 rfc2131.txt 5 rfc1035.txt 13 rfc867.txt 3null rfc862.txt 3 rfc5036.txt 10 rfc4862.txt 2 rfc1002.txt 50 rfc2865.txt 24 rfc2348.txt 1 rfc3550.txt 15 rfc865.txt 3 rfc1001.txt 33 rfc1055.txt 1 rfc1123.txt 25null rfc950.txt 1 rfc1191.txt 3 rfc4502.txt 5 rfc1213.txt 19 rfc1350.txt 3 rfc863.txt 3 rfc1981.txt 3 rfc768.txt 6
+LAN	null rfc2895.txt 4 rfc1122.txt 10 rfc1044.txt 1 rfc1212.txt 5 rfc5321.txt 2 rfc3461.txt 1null rfc1629.txt 3 rfc1559.txt 3 rfc1155.txt 2 rfc1658.txt 5 rfc2613.txt 1 rfc1659.txt 5null rfc4862.txt 1 rfc2348.txt 1 rfc1660.txt 5 rfc2427.txt 11 rfc2067.txt 17 rfc1123.txt 1null rfc950.txt 12 rfc2115.txt 2 rfc1724.txt 3 rfc1694.txt 7 rfc1661.txt 1 rfc1213.txt 5 rfc1748.txt 6
+PPP	null rfc2863.txt 12 rfc4861.txt 1 rfc5531.txt 1 rfc2460.txt 3 rfc1994.txt 21 rfc4941.txt 2null rfc1662.txt 22 rfc1659.txt 1 rfc5072.txt 61null rfc5036.txt 2 rfc4862.txt 1 rfc2865.txt 16 rfc1990.txt 72 rfc2427.txt 1null rfc2115.txt 1 rfc1661.txt 40 rfc1989.txt 26 rfc1981.txt 1 rfc1762.txt 19
+HDLC	null rfc2863.txt 3 rfc907.txt 2 rfc1122.txt 1null rfc1662.txt 4null rfc2865.txt 1null rfc891.txt 2
+Elapsed time = 295

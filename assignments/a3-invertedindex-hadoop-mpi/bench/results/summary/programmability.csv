@@ -1,0 +1,5 @@
+program,loc,bytes,boilerplate_lines,boilerplate_pct,ccn,ccn_function
+mapreduce_java,92,8871,34,37.0,7,InvertedIndexes.java:map
+streaming_cpp,140,61072,2,1.4,11,mapper.cpp:main
+mpijava,101,3925,13,12.9,13,InvertedIndexing.java:InvertedIndexing
+mpi_cpp,140,139216,29,20.7,13,invertedindexes.cpp:invertedIndexing

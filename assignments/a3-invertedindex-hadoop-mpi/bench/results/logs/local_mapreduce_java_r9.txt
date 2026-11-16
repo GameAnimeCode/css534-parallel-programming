@@ -1,0 +1,586 @@
+$ hadoop jar invertedindexes.jar InvertedIndexes rfc output TCP UDP LAN PPP HDLC
+Start time = 
+1794790912.249403894
+2026-11-15 17:01:53,546 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-11-15 17:01:53,639 WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+2026-11-15 17:01:53,825 INFO mapreduce.JobSubmitter: number of splits:169
+2026-11-15 17:01:53,920 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_local1839704391_0001
+2026-11-15 17:01:53,920 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 17:01:54,002 INFO mapreduce.Job: The url to track the job: http://localhost:8080/
+2026-11-15 17:01:54,003 INFO mapreduce.Job: Running job: job_local1839704391_0001
+2026-11-15 17:01:54,136 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000000_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,389 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000000_0
+2026-11-15 17:01:54,389 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000001_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,463 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000001_0
+2026-11-15 17:01:54,463 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000002_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,524 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000002_0
+2026-11-15 17:01:54,525 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000003_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,581 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000003_0
+2026-11-15 17:01:54,581 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000004_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,635 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000004_0
+2026-11-15 17:01:54,635 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000005_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,673 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000005_0
+2026-11-15 17:01:54,673 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000006_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,713 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000006_0
+2026-11-15 17:01:54,713 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000007_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,753 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000007_0
+2026-11-15 17:01:54,753 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000008_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,792 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000008_0
+2026-11-15 17:01:54,792 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000009_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,828 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000009_0
+2026-11-15 17:01:54,828 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000010_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,869 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000010_0
+2026-11-15 17:01:54,869 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000011_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,903 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000011_0
+2026-11-15 17:01:54,903 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000012_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,939 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000012_0
+2026-11-15 17:01:54,939 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000013_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:54,969 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000013_0
+2026-11-15 17:01:54,969 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000014_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,006 INFO mapreduce.Job: Job job_local1839704391_0001 running in uber mode : false
+2026-11-15 17:01:55,007 INFO mapreduce.Job:  map 8% reduce 0%
+2026-11-15 17:01:55,007 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000014_0
+2026-11-15 17:01:55,007 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000015_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,038 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000015_0
+2026-11-15 17:01:55,038 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000016_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,068 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000016_0
+2026-11-15 17:01:55,068 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000017_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,103 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000017_0
+2026-11-15 17:01:55,104 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000018_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,132 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000018_0
+2026-11-15 17:01:55,132 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000019_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,162 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000019_0
+2026-11-15 17:01:55,162 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000020_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,198 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000020_0
+2026-11-15 17:01:55,198 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000021_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,227 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000021_0
+2026-11-15 17:01:55,227 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000022_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,258 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000022_0
+2026-11-15 17:01:55,258 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000023_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,292 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000023_0
+2026-11-15 17:01:55,292 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000024_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,322 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000024_0
+2026-11-15 17:01:55,322 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000025_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,350 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000025_0
+2026-11-15 17:01:55,350 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000026_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,387 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000026_0
+2026-11-15 17:01:55,387 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000027_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,412 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000027_0
+2026-11-15 17:01:55,412 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000028_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,437 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000028_0
+2026-11-15 17:01:55,437 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000029_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,468 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000029_0
+2026-11-15 17:01:55,468 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000030_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,492 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000030_0
+2026-11-15 17:01:55,492 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000031_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,519 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000031_0
+2026-11-15 17:01:55,519 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000032_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,553 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000032_0
+2026-11-15 17:01:55,553 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000033_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,579 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000033_0
+2026-11-15 17:01:55,579 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000034_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,606 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000034_0
+2026-11-15 17:01:55,606 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000035_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,639 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000035_0
+2026-11-15 17:01:55,639 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000036_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,671 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000036_0
+2026-11-15 17:01:55,671 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000037_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,698 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000037_0
+2026-11-15 17:01:55,698 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000038_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,723 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000038_0
+2026-11-15 17:01:55,723 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000039_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,750 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000039_0
+2026-11-15 17:01:55,750 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000040_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,778 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000040_0
+2026-11-15 17:01:55,778 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000041_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,802 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000041_0
+2026-11-15 17:01:55,802 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000042_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,826 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000042_0
+2026-11-15 17:01:55,826 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000043_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,850 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000043_0
+2026-11-15 17:01:55,850 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000044_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,878 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000044_0
+2026-11-15 17:01:55,878 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000045_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,901 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000045_0
+2026-11-15 17:01:55,901 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000046_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,937 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000046_0
+2026-11-15 17:01:55,937 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000047_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,960 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000047_0
+2026-11-15 17:01:55,960 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000048_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:55,991 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000048_0
+2026-11-15 17:01:55,991 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000049_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,008 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 17:01:56,024 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000049_0
+2026-11-15 17:01:56,024 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000050_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,047 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000050_0
+2026-11-15 17:01:56,047 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000051_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,075 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000051_0
+2026-11-15 17:01:56,075 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000052_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,105 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000052_0
+2026-11-15 17:01:56,105 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000053_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,130 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000053_0
+2026-11-15 17:01:56,130 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000054_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,153 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000054_0
+2026-11-15 17:01:56,153 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000055_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,174 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000055_0
+2026-11-15 17:01:56,174 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000056_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,200 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000056_0
+2026-11-15 17:01:56,200 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000057_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,223 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000057_0
+2026-11-15 17:01:56,223 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000058_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,245 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000058_0
+2026-11-15 17:01:56,245 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000059_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,274 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000059_0
+2026-11-15 17:01:56,274 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000060_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,300 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000060_0
+2026-11-15 17:01:56,300 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000061_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,322 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000061_0
+2026-11-15 17:01:56,323 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000062_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,345 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000062_0
+2026-11-15 17:01:56,345 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000063_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,367 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000063_0
+2026-11-15 17:01:56,367 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000064_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,393 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000064_0
+2026-11-15 17:01:56,393 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000065_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,415 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000065_0
+2026-11-15 17:01:56,415 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000066_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,436 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000066_0
+2026-11-15 17:01:56,436 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000067_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,457 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000067_0
+2026-11-15 17:01:56,457 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000068_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,481 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000068_0
+2026-11-15 17:01:56,481 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000069_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,503 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000069_0
+2026-11-15 17:01:56,503 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000070_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,523 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000070_0
+2026-11-15 17:01:56,523 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000071_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,545 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000071_0
+2026-11-15 17:01:56,545 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000072_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,572 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000072_0
+2026-11-15 17:01:56,572 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000073_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,593 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000073_0
+2026-11-15 17:01:56,593 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000074_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,613 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000074_0
+2026-11-15 17:01:56,613 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000075_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,634 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000075_0
+2026-11-15 17:01:56,634 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000076_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,658 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000076_0
+2026-11-15 17:01:56,658 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000077_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,679 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000077_0
+2026-11-15 17:01:56,679 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000078_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,703 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000078_0
+2026-11-15 17:01:56,703 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000079_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,728 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000079_0
+2026-11-15 17:01:56,728 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000080_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,758 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000080_0
+2026-11-15 17:01:56,758 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000081_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,778 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000081_0
+2026-11-15 17:01:56,778 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000082_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,799 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000082_0
+2026-11-15 17:01:56,799 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000083_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,819 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000083_0
+2026-11-15 17:01:56,819 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000084_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,845 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000084_0
+2026-11-15 17:01:56,845 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000085_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,865 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000085_0
+2026-11-15 17:01:56,865 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000086_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,885 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000086_0
+2026-11-15 17:01:56,885 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000087_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,905 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000087_0
+2026-11-15 17:01:56,905 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000088_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,935 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000088_0
+2026-11-15 17:01:56,935 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000089_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,959 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000089_0
+2026-11-15 17:01:56,959 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000090_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:56,980 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000090_0
+2026-11-15 17:01:56,980 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000091_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,000 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000091_0
+2026-11-15 17:01:57,000 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000092_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,027 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000092_0
+2026-11-15 17:01:57,027 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000093_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,047 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000093_0
+2026-11-15 17:01:57,047 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000094_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,067 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000094_0
+2026-11-15 17:01:57,067 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000095_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,090 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000095_0
+2026-11-15 17:01:57,090 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000096_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,114 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000096_0
+2026-11-15 17:01:57,115 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000097_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,133 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000097_0
+2026-11-15 17:01:57,133 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000098_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,157 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000098_0
+2026-11-15 17:01:57,157 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000099_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,177 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000099_0
+2026-11-15 17:01:57,177 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000100_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,204 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000100_0
+2026-11-15 17:01:57,204 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000101_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,224 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000101_0
+2026-11-15 17:01:57,224 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000102_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,243 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000102_0
+2026-11-15 17:01:57,243 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000103_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,262 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000103_0
+2026-11-15 17:01:57,262 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000104_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,287 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000104_0
+2026-11-15 17:01:57,287 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000105_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,305 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000105_0
+2026-11-15 17:01:57,305 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000106_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,323 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000106_0
+2026-11-15 17:01:57,323 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000107_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,342 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000107_0
+2026-11-15 17:01:57,342 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000108_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,363 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000108_0
+2026-11-15 17:01:57,363 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000109_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,382 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000109_0
+2026-11-15 17:01:57,382 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000110_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,405 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000110_0
+2026-11-15 17:01:57,405 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000111_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,423 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000111_0
+2026-11-15 17:01:57,423 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000112_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,446 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000112_0
+2026-11-15 17:01:57,446 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000113_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,464 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000113_0
+2026-11-15 17:01:57,464 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000114_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,482 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000114_0
+2026-11-15 17:01:57,482 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000115_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,499 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000115_0
+2026-11-15 17:01:57,499 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000116_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,524 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000116_0
+2026-11-15 17:01:57,524 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000117_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,541 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000117_0
+2026-11-15 17:01:57,541 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000118_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,562 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000118_0
+2026-11-15 17:01:57,562 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000119_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,582 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000119_0
+2026-11-15 17:01:57,582 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000120_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,607 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000120_0
+2026-11-15 17:01:57,607 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000121_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,626 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000121_0
+2026-11-15 17:01:57,626 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000122_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,644 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000122_0
+2026-11-15 17:01:57,644 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000123_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,663 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000123_0
+2026-11-15 17:01:57,663 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000124_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,686 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000124_0
+2026-11-15 17:01:57,686 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000125_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,704 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000125_0
+2026-11-15 17:01:57,704 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000126_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,723 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000126_0
+2026-11-15 17:01:57,723 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000127_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,743 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000127_0
+2026-11-15 17:01:57,743 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000128_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,765 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000128_0
+2026-11-15 17:01:57,765 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000129_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,782 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000129_0
+2026-11-15 17:01:57,782 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000130_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,799 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000130_0
+2026-11-15 17:01:57,799 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000131_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,817 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000131_0
+2026-11-15 17:01:57,817 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000132_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,838 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000132_0
+2026-11-15 17:01:57,838 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000133_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,855 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000133_0
+2026-11-15 17:01:57,855 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000134_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,873 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000134_0
+2026-11-15 17:01:57,873 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000135_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,891 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000135_0
+2026-11-15 17:01:57,891 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000136_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,912 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000136_0
+2026-11-15 17:01:57,912 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000137_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,928 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000137_0
+2026-11-15 17:01:57,929 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000138_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,946 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000138_0
+2026-11-15 17:01:57,946 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000139_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,963 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000139_0
+2026-11-15 17:01:57,963 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000140_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:57,983 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000140_0
+2026-11-15 17:01:57,983 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000141_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,001 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000141_0
+2026-11-15 17:01:58,001 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000142_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,024 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000142_0
+2026-11-15 17:01:58,024 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000143_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,045 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000143_0
+2026-11-15 17:01:58,045 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000144_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,068 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000144_0
+2026-11-15 17:01:58,068 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000145_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,086 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000145_0
+2026-11-15 17:01:58,086 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000146_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,104 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000146_0
+2026-11-15 17:01:58,104 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000147_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,169 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000147_0
+2026-11-15 17:01:58,169 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000148_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,198 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000148_0
+2026-11-15 17:01:58,198 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000149_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,216 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000149_0
+2026-11-15 17:01:58,216 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000150_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,233 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000150_0
+2026-11-15 17:01:58,233 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000151_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,249 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000151_0
+2026-11-15 17:01:58,249 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000152_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,273 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000152_0
+2026-11-15 17:01:58,273 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000153_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,290 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000153_0
+2026-11-15 17:01:58,290 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000154_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,307 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000154_0
+2026-11-15 17:01:58,307 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000155_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,322 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000155_0
+2026-11-15 17:01:58,322 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000156_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,343 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000156_0
+2026-11-15 17:01:58,343 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000157_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,361 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000157_0
+2026-11-15 17:01:58,361 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000158_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,378 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000158_0
+2026-11-15 17:01:58,378 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000159_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,396 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000159_0
+2026-11-15 17:01:58,396 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000160_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,418 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000160_0
+2026-11-15 17:01:58,418 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000161_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,434 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000161_0
+2026-11-15 17:01:58,435 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000162_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,451 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000162_0
+2026-11-15 17:01:58,451 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000163_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,468 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000163_0
+2026-11-15 17:01:58,468 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000164_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,490 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000164_0
+2026-11-15 17:01:58,490 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000165_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,508 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000165_0
+2026-11-15 17:01:58,508 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000166_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,525 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000166_0
+2026-11-15 17:01:58,525 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000167_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,542 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000167_0
+2026-11-15 17:01:58,542 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_m_000168_0
+this.conf = Configuration: core-default.xml, core-site.xml, mapred-default.xml, mapred-site.xml, yarn-default.xml, yarn-site.xml, hdfs-default.xml, hdfs-rbf-default.xml, hdfs-site.xml, hdfs-rbf-site.xml, file:/tmp/hadoop-USER/mapred/local/localRunner/USER/job_local1839704391_0001/job_local1839704391_0001.xml
+2026-11-15 17:01:58,567 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_m_000168_0
+2026-11-15 17:01:58,572 INFO mapred.LocalJobRunner: Starting task: attempt_local1839704391_0001_r_000000_0
+2026-11-15 17:01:58,579 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-11-15 17:01:58,664 WARN io.ReadaheadPool: Failed readahead on ifile
+EBADF: Bad file descriptor
+2026-11-15 17:01:58,683 WARN io.ReadaheadPool: Failed readahead on ifile
+EBADF: Bad file descriptor
+2026-11-15 17:01:58,691 WARN io.ReadaheadPool: Failed readahead on ifile
+EBADF: Bad file descriptor
+2026-11-15 17:01:58,698 WARN io.ReadaheadPool: Failed readahead on ifile
+EBADF: Bad file descriptor
+2026-11-15 17:01:58,841 INFO mapred.LocalJobRunner: Finishing task: attempt_local1839704391_0001_r_000000_0
+2026-11-15 17:01:59,011 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 17:01:59,011 INFO mapreduce.Job: Job job_local1839704391_0001 completed successfully
+2026-11-15 17:01:59,045 INFO mapreduce.Job: Counters: 36
+	File System Counters
+		FILE: Number of bytes read=62394714
+		FILE: Number of bytes written=127039101
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1494482337
+		HDFS: Number of bytes written=2283
+		HDFS: Number of read operations=29583
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=172
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=299992
+		Map output records=2047
+		Map output bytes=36504
+		Map output materialized bytes=4397
+		Input split bytes=18729
+		Combine input records=2047
+		Combine output records=160
+		Reduce input groups=5
+		Reduce shuffle bytes=4397
+		Reduce input records=160
+		Reduce output records=5
+		Spilled Records=320
+		Shuffled Maps =169
+		Failed Shuffles=0
+		Merged Map outputs=169
+		GC time elapsed (ms)=162
+		Total committed heap usage (bytes)=183072980992
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=11463932
+	File Output Format Counters 
+		Bytes Written=2283
+Elapsed time = 5623
+End time = 
+1794790919.404978395
+$ hdfs dfs -cat output/part-00000
+HDLC	rfc1122.txt 1 rfc2863.txt 3 rfc2865.txt 1 rfc891.txt 2 rfc907.txt 2 rfc1662.txt 4 
+LAN	rfc1213.txt 5 rfc2427.txt 11 rfc1660.txt 5 rfc1122.txt 10 rfc1629.txt 3 rfc4862.txt 1 rfc1748.txt 6 rfc2067.txt 17 rfc3461.txt 1 rfc2115.txt 2 rfc1155.txt 2 rfc5321.txt 2 rfc2895.txt 4 rfc1212.txt 5 rfc1724.txt 3 rfc1659.txt 5 rfc1559.txt 3 rfc1044.txt 1 rfc1661.txt 1 rfc950.txt 12 rfc1123.txt 1 rfc2613.txt 1 rfc1658.txt 5 rfc1694.txt 7 rfc2348.txt 1 
+PPP	rfc2427.txt 1 rfc2865.txt 16 rfc4862.txt 1 rfc2460.txt 3 rfc1990.txt 72 rfc4941.txt 2 rfc5036.txt 2 rfc1662.txt 22 rfc5072.txt 61 rfc2115.txt 1 rfc1659.txt 1 rfc4861.txt 1 rfc1989.txt 26 rfc1994.txt 21 rfc1661.txt 40 rfc1762.txt 19 rfc1981.txt 1 rfc2863.txt 12 rfc5531.txt 1 
+TCP	rfc1123.txt 41 rfc1155.txt 1 rfc1055.txt 3 rfc5036.txt 58 rfc2067.txt 1 rfc791.txt 12 rfc2355.txt 2 rfc866.txt 3 rfc1006.txt 24 rfc1191.txt 25 rfc2895.txt 3 rfc854.txt 10 rfc1658.txt 1 rfc922.txt 1 rfc6152.txt 1 rfc894.txt 2 rfc862.txt 3 rfc1002.txt 38 rfc1034.txt 5 rfc3551.txt 6 rfc1122.txt 221 rfc1042.txt 3 rfc4271.txt 126 rfc5531.txt 3 rfc1870.txt 1 rfc865.txt 3 rfc1390.txt 2 rfc3986.txt 2 rfc1213.txt 33 rfc793.txt 278 rfc2289.txt 1 rfc3550.txt 1 rfc1001.txt 123 rfc1201.txt 2 rfc5734.txt 42 rfc5322.txt 1 rfc868.txt 1 rfc4862.txt 7 rfc2865.txt 10 rfc2741.txt 8 rfc5730.txt 1 rfc1981.txt 18 rfc864.txt 5 rfc3801.txt 3 rfc1188.txt 2 rfc1356.txt 3 rfc1288.txt 2 rfc919.txt 1 rfc1044.txt 2 rfc1132.txt 2 rfc792.txt 3 rfc907.txt 1 rfc1184.txt 2 rfc959.txt 5 rfc5065.txt 2 rfc4941.txt 1 rfc5321.txt 10 rfc2132.txt 11 rfc867.txt 3 rfc1939.txt 8 rfc1772.txt 5 rfc4861.txt 9 rfc2920.txt 9 rfc3912.txt 3 rfc2460.txt 12 rfc863.txt 3 rfc895.txt 2 rfc4456.txt 1 rfc1035.txt 12 rfc5681.txt 83 
+UDP	rfc1123.txt 25 rfc5036.txt 10 rfc1055.txt 1 rfc951.txt 11 rfc791.txt 2 rfc2131.txt 5 rfc866.txt 3 rfc1191.txt 3 rfc2895.txt 3 rfc3411.txt 2 rfc862.txt 3 rfc1002.txt 50 rfc1034.txt 2 rfc3551.txt 4 rfc1122.txt 65 rfc950.txt 1 rfc1542.txt 21 rfc1629.txt 1 rfc1350.txt 3 rfc5531.txt 2 rfc865.txt 3 rfc4502.txt 5 rfc1213.txt 19 rfc1001.txt 33 rfc3550.txt 15 rfc3417.txt 12 rfc868.txt 1 rfc768.txt 6 rfc4862.txt 2 rfc2865.txt 24 rfc2453.txt 2 rfc1981.txt 3 rfc864.txt 4 rfc2348.txt 1 rfc792.txt 3 rfc867.txt 3 rfc2132.txt 1 rfc863.txt 3 rfc2460.txt 8 rfc1035.txt 13 
+
+time_ok

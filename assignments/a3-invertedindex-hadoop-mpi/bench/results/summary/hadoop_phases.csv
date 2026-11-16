@@ -1,0 +1,7 @@
+cell,submit,map,reduce
+0,Single Java,0.54,4.68,0.44
+1,Single C++,0.66,10.47,0.79
+2,1 node Java,1.48,146.03,2.02
+3,1 node C++,1.58,145.07,2.02
+4,4 nodes Java,1.10,44.68,1.02
+5,4 nodes C++,1.30,46.60,2.03

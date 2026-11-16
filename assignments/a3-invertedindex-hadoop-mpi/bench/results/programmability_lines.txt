@@ -1,0 +1,85 @@
+== MapReduce (Java): 34 of 92 lines, highest CCN 7 in InvertedIndexes.java:map
+InvertedIndexes.java:13: JobConf conf;
+InvertedIndexes.java:14: public void configure( JobConf job ) {
+InvertedIndexes.java:15: this.conf = job;
+InvertedIndexes.java:16: System.err.println( "this.conf = " + job );
+InvertedIndexes.java:17: }
+InvertedIndexes.java:19: public void map(LongWritable docId, Text value, OutputCollector<Text, Text> output, Reporter reporter)
+InvertedIndexes.java:20: throws IOException {
+InvertedIndexes.java:22: int argc = Integer.parseInt( conf.get( "argc" ) );
+InvertedIndexes.java:42: if ( word.equals( ( String )conf.get( new String( "keyword" + i ) ) ) )
+InvertedIndexes.java:50: Text word = new Text( ( String )conf.get( new String( "keyword" + i ) ) );
+InvertedIndexes.java:59: public void reduce(Text key, Iterator<Text> values, OutputCollector<Text, Text> output, Reporter reporter)
+InvertedIndexes.java:60: throws IOException {
+InvertedIndexes.java:97: public static void main(String[] args) throws Exception {
+InvertedIndexes.java:101: JobConf conf = new JobConf(InvertedIndexes.class);
+InvertedIndexes.java:102: conf.setJobName("invertedindexes");
+InvertedIndexes.java:104: conf.setOutputKeyClass(Text.class);
+InvertedIndexes.java:105: conf.setOutputValueClass(Text.class);
+InvertedIndexes.java:107: conf.setJar("invertedindexes.jar");
+InvertedIndexes.java:108: conf.setMapperClass(InvertedIndexes.Map.class);
+InvertedIndexes.java:109: conf.setCombinerClass(InvertedIndexes.Reduce.class);
+InvertedIndexes.java:110: conf.setReducerClass(InvertedIndexes.Reduce.class);
+InvertedIndexes.java:112: conf.setInputFormat(TextInputFormat.class);
+InvertedIndexes.java:113: conf.setOutputFormat(TextOutputFormat.class);
+InvertedIndexes.java:115: FileInputFormat.setInputPaths(conf, new Path(args[0]));
+InvertedIndexes.java:116: FileOutputFormat.setOutputPath(conf, new Path(args[1]));
+InvertedIndexes.java:118: conf.set( "argc", String.valueOf( args.length - 2 ) );
+InvertedIndexes.java:119: for ( int i = 0; i < args.length - 2; i++ )
+InvertedIndexes.java:120: conf.set( "keyword" + i, args[i + 2] );
+InvertedIndexes.java:122: Date startTime = new Date( );
+InvertedIndexes.java:123: RunningJob job = JobClient.runJob(conf);
+InvertedIndexes.java:124: job.waitForCompletion( );
+InvertedIndexes.java:125: Date endTime = new Date( );
+InvertedIndexes.java:126: System.out.println( "Elapsed time = " + ( endTime.getTime( ) - startTime.getTime( ) ) );
+InvertedIndexes.java:127: }
+
+== Hadoop Streaming (C++): 2 of 140 lines, highest CCN 11 in mapper.cpp:main
+mapper.cpp:14: const char *inputFile = getenv("mapreduce_map_input_file");
+mapper.cpp:38: const char *value = getenv(keyName.c_str());
+
+== mpiJava (Java): 13 of 101 lines, highest CCN 13 in InvertedIndexing.java:InvertedIndexing
+InvertedIndexing.java:7: static int myrank = 0;;
+InvertedIndexing.java:8: static int nprocs = 0;
+InvertedIndexing.java:9: final static int master = 0;
+InvertedIndexing.java:51: if ( myrank == 0 ) {
+InvertedIndexing.java:53: Object[] recvObject = new Object[1];
+InvertedIndexing.java:54: MPI.COMM_WORLD.Recv( recvObject, 0, 1, MPI.OBJECT, worker, 0 );
+InvertedIndexing.java:61: MPI.COMM_WORLD.Send( emits, j, 1, MPI.OBJECT, master, 0 );
+InvertedIndexing.java:81: MPI.Init( args );
+InvertedIndexing.java:82: myrank = MPI.COMM_WORLD.Rank( );
+InvertedIndexing.java:83: nprocs = MPI.COMM_WORLD.Size( );
+InvertedIndexing.java:91: if ( myrank == 0 ) {
+InvertedIndexing.java:108: if ( myrank == 0 ) {
+InvertedIndexing.java:112: MPI.Finalize( );
+
+== MPI (C++): 29 of 140 lines, highest CCN 13 in invertedindexes.cpp:invertedIndexing
+invertedindexes.cpp:15: int myRank;           // Rank of this process.
+invertedindexes.cpp:16: int nProcs;           // Number of processes.
+invertedindexes.cpp:17: const int master = 0; // Rank that collects and prints the results.
+invertedindexes.cpp:18: const int tag = 0;    // Tag for all messages.
+invertedindexes.cpp:70: MPI_Abort(MPI_COMM_WORLD, 1);
+invertedindexes.cpp:100: if (myRank == master)
+invertedindexes.cpp:101: {
+invertedindexes.cpp:104: int bufferLength;
+invertedindexes.cpp:105: MPI_Recv(&bufferLength, 1, MPI_INT, worker, tag, MPI_COMM_WORLD,
+invertedindexes.cpp:106: MPI_STATUS_IGNORE);
+invertedindexes.cpp:108: string buffer(bufferLength, '\0');
+invertedindexes.cpp:109: MPI_Recv(buffer.data(), bufferLength, MPI_CHAR, worker, tag,
+invertedindexes.cpp:110: MPI_COMM_WORLD, MPI_STATUS_IGNORE);
+invertedindexes.cpp:112: emits[j] += buffer;
+invertedindexes.cpp:123: int bufferLength = static_cast<int>(emits[j].size());
+invertedindexes.cpp:124: MPI_Send(&bufferLength, 1, MPI_INT, master, tag, MPI_COMM_WORLD);
+invertedindexes.cpp:125: MPI_Send(emits[j].data(), bufferLength, MPI_CHAR, master, tag,
+invertedindexes.cpp:126: MPI_COMM_WORLD);
+invertedindexes.cpp:133: MPI_Init(&argc, &argv);
+invertedindexes.cpp:134: MPI_Comm_rank(MPI_COMM_WORLD, &myRank);
+invertedindexes.cpp:135: MPI_Comm_size(MPI_COMM_WORLD, &nProcs);
+invertedindexes.cpp:140: if (myRank == master)
+invertedindexes.cpp:141: {
+invertedindexes.cpp:145: MPI_Finalize();
+invertedindexes.cpp:158: if (myRank == master)
+invertedindexes.cpp:159: {
+invertedindexes.cpp:178: if (myRank == master)
+invertedindexes.cpp:179: {
+invertedindexes.cpp:183: MPI_Finalize();

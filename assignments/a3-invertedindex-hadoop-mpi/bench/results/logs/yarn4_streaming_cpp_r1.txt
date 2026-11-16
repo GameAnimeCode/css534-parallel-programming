@@ -1,0 +1,110 @@
+$ hadoop jar ~/hadoop-3.4.1/share/hadoop/tools/lib/hadoop-streaming-3.4.1.jar -files ./mapper,./reducer -mapper ./mapper -reducer ./reducer -cmdenv key0=TCP -cmdenv key1=UDP -cmdenv key2=LAN -cmdenv key3=PPP -cmdenv key4=HDLC -input /user/$USER/input/ -output /user/$USER/outputs
+Start time = 
+1794791175.590907190
+packageJobJar: [/tmp/hadoop-unjar15720444376422148216/] [] /tmp/streamjob7879830825253988972.jar tmpDir=null
+2026-11-15 17:06:17,039 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/USER/.staging/job_1794791067415_0002
+2026-11-15 17:06:17,716 INFO mapreduce.JobSubmitter: number of splits:169
+2026-11-15 17:06:17,885 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1794791067415_0002
+2026-11-15 17:06:17,885 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 17:06:18,102 INFO mapreduce.Job: The url to track the job: http://cssmpi12:58434/proxy/application_1794791067415_0002/
+2026-11-15 17:06:18,103 INFO mapreduce.Job: Running job: job_1794791067415_0002
+2026-11-15 17:06:23,210 INFO mapreduce.Job: Job job_1794791067415_0002 running in uber mode : false
+2026-11-15 17:06:23,212 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-15 17:06:30,334 INFO mapreduce.Job:  map 4% reduce 0%
+2026-11-15 17:06:31,346 INFO mapreduce.Job:  map 13% reduce 0%
+2026-11-15 17:06:32,357 INFO mapreduce.Job:  map 18% reduce 0%
+2026-11-15 17:06:37,429 INFO mapreduce.Job:  map 28% reduce 0%
+2026-11-15 17:06:38,445 INFO mapreduce.Job:  map 30% reduce 0%
+2026-11-15 17:06:39,456 INFO mapreduce.Job:  map 33% reduce 0%
+2026-11-15 17:06:40,468 INFO mapreduce.Job:  map 35% reduce 0%
+2026-11-15 17:06:42,498 INFO mapreduce.Job:  map 36% reduce 0%
+2026-11-15 17:06:43,505 INFO mapreduce.Job:  map 43% reduce 0%
+2026-11-15 17:06:44,514 INFO mapreduce.Job:  map 48% reduce 0%
+2026-11-15 17:06:47,554 INFO mapreduce.Job:  map 53% reduce 0%
+2026-11-15 17:06:48,562 INFO mapreduce.Job:  map 54% reduce 0%
+2026-11-15 17:06:49,569 INFO mapreduce.Job:  map 57% reduce 18%
+2026-11-15 17:06:50,577 INFO mapreduce.Job:  map 65% reduce 18%
+2026-11-15 17:06:52,606 INFO mapreduce.Job:  map 66% reduce 18%
+2026-11-15 17:06:55,632 INFO mapreduce.Job:  map 75% reduce 22%
+2026-11-15 17:06:56,642 INFO mapreduce.Job:  map 80% reduce 22%
+2026-11-15 17:06:57,650 INFO mapreduce.Job:  map 83% reduce 22%
+2026-11-15 17:07:00,674 INFO mapreduce.Job:  map 86% reduce 22%
+2026-11-15 17:07:01,680 INFO mapreduce.Job:  map 88% reduce 28%
+2026-11-15 17:07:02,688 INFO mapreduce.Job:  map 95% reduce 28%
+2026-11-15 17:07:03,696 INFO mapreduce.Job:  map 99% reduce 28%
+2026-11-15 17:07:04,703 INFO mapreduce.Job:  map 100% reduce 28%
+2026-11-15 17:07:05,711 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 17:07:05,723 INFO mapreduce.Job: Job job_1794791067415_0002 completed successfully
+2026-11-15 17:07:05,797 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=3229
+		FILE: Number of bytes written=53306379
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=11482999
+		HDFS: Number of bytes written=2283
+		HDFS: Number of read operations=512
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=169
+		Launched reduce tasks=1
+		Data-local map tasks=169
+		Total time spent by all maps in occupied slots (ms)=942088
+		Total time spent by all reduces in occupied slots (ms)=32326
+		Total time spent by all map tasks (ms)=942088
+		Total time spent by all reduce tasks (ms)=32326
+		Total vcore-milliseconds taken by all map tasks=942088
+		Total vcore-milliseconds taken by all reduce tasks=32326
+		Total megabyte-milliseconds taken by all map tasks=964698112
+		Total megabyte-milliseconds taken by all reduce tasks=33101824
+	Map-Reduce Framework
+		Map input records=299992
+		Map output records=160
+		Map output bytes=2903
+		Map output materialized bytes=4237
+		Input split bytes=19067
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=5
+		Reduce shuffle bytes=4237
+		Reduce input records=160
+		Reduce output records=5
+		Spilled Records=320
+		Shuffled Maps =169
+		Failed Shuffles=0
+		Merged Map outputs=169
+		GC time elapsed (ms)=12919
+		CPU time spent (ms)=138310
+		Physical memory (bytes) snapshot=47548084224
+		Virtual memory (bytes) snapshot=471058333696
+		Total committed heap usage (bytes)=26300383232
+		Peak Map Physical memory (bytes)=317431808
+		Peak Map Virtual memory (bytes)=2785947648
+		Peak Reduce Physical memory (bytes)=216412160
+		Peak Reduce Virtual memory (bytes)=2774827008
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=11463932
+	File Output Format Counters 
+		Bytes Written=2283
+2026-11-15 17:07:05,797 INFO streaming.StreamJob: Output directory: /user/USER/outputs
+End time = 
+1794791226.164753018
+$ hdfs dfs -cat /user/$USER/outputs/part-00000
+HDLC	rfc1122.txt 1 rfc1662.txt 4 rfc2863.txt 3 rfc2865.txt 1 rfc891.txt 2 rfc907.txt 2 
+LAN	rfc1044.txt 1 rfc1122.txt 10 rfc1123.txt 1 rfc1155.txt 2 rfc1212.txt 5 rfc1213.txt 5 rfc1559.txt 3 rfc1629.txt 3 rfc1658.txt 5 rfc1659.txt 5 rfc1660.txt 5 rfc1661.txt 1 rfc1694.txt 7 rfc1724.txt 3 rfc1748.txt 6 rfc2067.txt 17 rfc2115.txt 2 rfc2348.txt 1 rfc2427.txt 11 rfc2613.txt 1 rfc2895.txt 4 rfc3461.txt 1 rfc4862.txt 1 rfc5321.txt 2 rfc950.txt 12 
+PPP	rfc1659.txt 1 rfc1661.txt 40 rfc1662.txt 22 rfc1762.txt 19 rfc1981.txt 1 rfc1989.txt 26 rfc1990.txt 72 rfc1994.txt 21 rfc2115.txt 1 rfc2427.txt 1 rfc2460.txt 3 rfc2863.txt 12 rfc2865.txt 16 rfc4861.txt 1 rfc4862.txt 1 rfc4941.txt 2 rfc5036.txt 2 rfc5072.txt 61 rfc5531.txt 1 
+TCP	rfc1001.txt 123 rfc1002.txt 38 rfc1006.txt 24 rfc1034.txt 5 rfc1035.txt 12 rfc1042.txt 3 rfc1044.txt 2 rfc1055.txt 3 rfc1122.txt 221 rfc1123.txt 41 rfc1132.txt 2 rfc1155.txt 1 rfc1184.txt 2 rfc1188.txt 2 rfc1191.txt 25 rfc1201.txt 2 rfc1213.txt 33 rfc1288.txt 2 rfc1356.txt 3 rfc1390.txt 2 rfc1658.txt 1 rfc1772.txt 5 rfc1870.txt 1 rfc1939.txt 8 rfc1981.txt 18 rfc2067.txt 1 rfc2132.txt 11 rfc2289.txt 1 rfc2355.txt 2 rfc2460.txt 12 rfc2741.txt 8 rfc2865.txt 10 rfc2895.txt 3 rfc2920.txt 9 rfc3550.txt 1 rfc3551.txt 6 rfc3801.txt 3 rfc3912.txt 3 rfc3986.txt 2 rfc4271.txt 126 rfc4456.txt 1 rfc4861.txt 9 rfc4862.txt 7 rfc4941.txt 1 rfc5036.txt 58 rfc5065.txt 2 rfc5321.txt 10 rfc5322.txt 1 rfc5531.txt 3 rfc5681.txt 83 rfc5730.txt 1 rfc5734.txt 42 rfc6152.txt 1 rfc791.txt 12 rfc792.txt 3 rfc793.txt 278 rfc854.txt 10 rfc862.txt 3 rfc863.txt 3 rfc864.txt 5 rfc865.txt 3 rfc866.txt 3 rfc867.txt 3 rfc868.txt 1 rfc894.txt 2 rfc895.txt 2 rfc907.txt 1 rfc919.txt 1 rfc922.txt 1 rfc959.txt 5 
+UDP	rfc1001.txt 33 rfc1002.txt 50 rfc1034.txt 2 rfc1035.txt 13 rfc1055.txt 1 rfc1122.txt 65 rfc1123.txt 25 rfc1191.txt 3 rfc1213.txt 19 rfc1350.txt 3 rfc1542.txt 21 rfc1629.txt 1 rfc1981.txt 3 rfc2131.txt 5 rfc2132.txt 1 rfc2348.txt 1 rfc2453.txt 2 rfc2460.txt 8 rfc2865.txt 24 rfc2895.txt 3 rfc3411.txt 2 rfc3417.txt 12 rfc3550.txt 15 rfc3551.txt 4 rfc4502.txt 5 rfc4862.txt 2 rfc5036.txt 10 rfc5531.txt 2 rfc768.txt 6 rfc791.txt 2 rfc792.txt 3 rfc862.txt 3 rfc863.txt 3 rfc864.txt 4 rfc865.txt 3 rfc866.txt 3 rfc867.txt 3 rfc868.txt 1 rfc950.txt 1 rfc951.txt 11 
+
+time_ok

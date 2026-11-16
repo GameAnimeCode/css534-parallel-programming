@@ -1,0 +1,165 @@
+16:52:00 phase setup start
+16:52:01 setup done
+16:52:01 phase build start
+16:52:05 build done
+16:52:11 ring up on cssmpi12 cssmpi13 cssmpi14 cssmpi15; 1 rank runs on cssmpi12
+16:52:11 phase mpi start
+16:52:11 professor's MPI binary: exit 0
+16:52:12 mpi mpi_cpp n=1 r=1 time=0.410271 wall=0.64 match=yes
+16:52:13 mpi mpijava n=1 r=1 time=0.647 wall=1.05 match=yes
+16:52:14 mpi mpi_cpp n=2 r=1 time=0.281825 wall=0.64 match=yes
+16:52:15 mpi mpijava n=2 r=1 time=0.496 wall=1.12 match=yes
+16:52:15 mpi mpi_cpp n=3 r=1 time=0.218989 wall=0.55 match=yes
+16:52:16 mpi mpijava n=3 r=1 time=0.426 wall=0.95 match=yes
+16:52:17 mpi mpi_cpp n=4 r=1 time=0.120966 wall=0.47 match=yes
+16:52:18 mpi mpijava n=4 r=1 time=0.282 wall=0.80 match=yes
+16:52:18 mpi mpi_cpp n=1 r=2 time=0.240309 wall=0.47 match=yes
+16:52:19 mpi mpijava n=1 r=2 time=0.574 wall=0.93 match=yes
+16:52:20 mpi mpi_cpp n=2 r=2 time=0.133411 wall=0.47 match=yes
+16:52:21 mpi mpijava n=2 r=2 time=0.473 wall=0.93 match=yes
+16:52:21 mpi mpi_cpp n=3 r=2 time=0.10049 wall=0.45 match=yes
+16:52:22 mpi mpijava n=3 r=2 time=0.323 wall=0.77 match=yes
+16:52:22 mpi mpi_cpp n=4 r=2 time=0.083218 wall=0.45 match=yes
+16:52:23 mpi mpijava n=4 r=2 time=0.297 wall=0.76 match=yes
+16:52:24 mpi mpi_cpp n=1 r=3 time=0.234855 wall=0.47 match=yes
+16:52:25 mpi mpijava n=1 r=3 time=0.604 wall=0.96 match=yes
+16:52:25 mpi mpi_cpp n=2 r=3 time=0.128958 wall=0.46 match=yes
+16:52:26 mpi mpijava n=2 r=3 time=0.463 wall=0.93 match=yes
+16:52:27 mpi mpi_cpp n=3 r=3 time=0.100327 wall=0.45 match=yes
+16:52:28 mpi mpijava n=3 r=3 time=0.306 wall=0.77 match=yes
+16:52:28 mpi mpi_cpp n=4 r=3 time=0.08206 wall=0.41 match=yes
+16:52:29 mpi mpijava n=4 r=3 time=0.263 wall=0.71 match=yes
+16:52:29 mpi mpi_cpp n=1 r=4 time=0.2291 wall=0.47 match=yes
+16:52:30 mpi mpijava n=1 r=4 time=0.585 wall=0.92 match=yes
+16:52:31 mpi mpi_cpp n=2 r=4 time=0.125442 wall=0.43 match=yes
+16:52:31 mpi mpijava n=2 r=4 time=0.443 wall=0.88 match=yes
+16:52:32 mpi mpi_cpp n=3 r=4 time=0.086382 wall=0.40 match=yes
+16:52:33 mpi mpijava n=3 r=4 time=0.318 wall=0.75 match=yes
+16:52:33 mpi mpi_cpp n=4 r=4 time=0.101193 wall=0.37 match=yes
+16:52:34 mpi mpijava n=4 r=4 time=0.301 wall=0.73 match=yes
+16:52:34 mpi mpi_cpp n=1 r=5 time=0.204551 wall=0.43 match=yes
+16:52:35 mpi mpijava n=1 r=5 time=0.623 wall=0.96 match=yes
+16:52:36 mpi mpi_cpp n=2 r=5 time=0.130098 wall=0.45 match=yes
+16:52:37 mpi mpijava n=2 r=5 time=0.436 wall=0.86 match=yes
+16:52:37 mpi mpi_cpp n=3 r=5 time=0.085511 wall=0.40 match=yes
+16:52:38 mpi mpijava n=3 r=5 time=0.308 wall=0.73 match=yes
+16:52:38 mpi mpi_cpp n=4 r=5 time=0.075923 wall=0.39 match=yes
+16:52:39 mpi mpijava n=4 r=5 time=0.294 wall=0.73 match=yes
+16:52:39 mpi mpi_cpp n=1 r=6 time=0.206447 wall=0.41 match=yes
+16:52:40 mpi mpijava n=1 r=6 time=0.576 wall=0.91 match=yes
+16:52:41 mpi mpi_cpp n=2 r=6 time=0.126425 wall=0.45 match=yes
+16:52:41 mpi mpijava n=2 r=6 time=0.429 wall=0.84 match=yes
+16:52:42 mpi mpi_cpp n=3 r=6 time=0.087346 wall=0.40 match=yes
+16:52:43 mpi mpijava n=3 r=6 time=0.325 wall=0.75 match=yes
+16:52:43 mpi mpi_cpp n=4 r=6 time=0.067156 wall=0.40 match=yes
+16:52:44 mpi mpijava n=4 r=6 time=0.307 wall=0.72 match=yes
+16:52:44 mpi mpi_cpp n=1 r=7 time=0.204945 wall=0.41 match=yes
+16:52:45 mpi mpijava n=1 r=7 time=0.586 wall=0.90 match=yes
+16:52:46 mpi mpi_cpp n=2 r=7 time=0.126671 wall=0.43 match=yes
+16:52:46 mpi mpijava n=2 r=7 time=0.432 wall=0.86 match=yes
+16:52:47 mpi mpi_cpp n=3 r=7 time=0.08583 wall=0.40 match=yes
+16:52:48 mpi mpijava n=3 r=7 time=0.314 wall=0.74 match=yes
+16:52:48 mpi mpi_cpp n=4 r=7 time=0.092709 wall=0.42 match=yes
+16:52:49 mpi mpijava n=4 r=7 time=0.272 wall=0.68 match=yes
+16:52:49 mpi mpi_cpp n=1 r=8 time=0.204604 wall=0.42 match=yes
+16:52:50 mpi mpijava n=1 r=8 time=0.606 wall=0.92 match=yes
+16:52:51 mpi mpi_cpp n=2 r=8 time=0.124006 wall=0.43 match=yes
+16:52:51 mpi mpijava n=2 r=8 time=0.433 wall=0.83 match=yes
+16:52:52 mpi mpi_cpp n=3 r=8 time=0.087666 wall=0.41 match=yes
+16:52:53 mpi mpijava n=3 r=8 time=0.319 wall=0.74 match=yes
+16:52:53 mpi mpi_cpp n=4 r=8 time=0.070984 wall=0.40 match=yes
+16:52:54 mpi mpijava n=4 r=8 time=0.292 wall=0.73 match=yes
+16:52:54 mpi mpi_cpp n=1 r=9 time=0.205643 wall=0.42 match=yes
+16:52:55 mpi mpijava n=1 r=9 time=0.639 wall=0.97 match=yes
+16:52:56 mpi mpi_cpp n=2 r=9 time=0.123127 wall=0.43 match=yes
+16:52:56 mpi mpijava n=2 r=9 time=0.435 wall=0.85 match=yes
+16:52:57 mpi mpi_cpp n=3 r=9 time=0.085972 wall=0.40 match=yes
+16:52:58 mpi mpijava n=3 r=9 time=0.304 wall=0.72 match=yes
+16:52:58 mpi mpi_cpp n=4 r=9 time=0.109382 wall=0.43 match=yes
+16:52:59 mpi mpijava n=4 r=9 time=0.295 wall=0.71 match=yes
+16:52:59 mpi mpi_cpp n=1 r=10 time=0.211813 wall=0.42 match=yes
+16:53:00 mpi mpijava n=1 r=10 time=0.636 wall=0.99 match=yes
+16:53:01 mpi mpi_cpp n=2 r=10 time=0.125085 wall=0.43 match=yes
+16:53:02 mpi mpijava n=2 r=10 time=0.45 wall=0.88 match=yes
+16:53:02 mpi mpi_cpp n=3 r=10 time=0.09604 wall=0.41 match=yes
+16:53:03 mpi mpijava n=3 r=10 time=0.318 wall=0.73 match=yes
+16:53:03 mpi mpi_cpp n=4 r=10 time=0.067214 wall=0.39 match=yes
+16:53:04 mpi mpijava n=4 r=10 time=0.282 wall=0.69 match=yes
+16:53:04 phase phases start
+16:53:04 phases x_phases n=1 r=1 time=0.208236 wall=0.43 match=yes
+16:53:05 phases x_phases n=2 r=1 time=0.124464 wall=0.55 match=yes
+16:53:05 phases x_phases n=3 r=1 time=0.085728 wall=0.41 match=yes
+16:53:06 phases x_phases n=4 r=1 time=0.075275 wall=0.39 match=yes
+16:53:06 phases x_phases n=1 r=2 time=0.203965 wall=0.43 match=yes
+16:53:07 phases x_phases n=2 r=2 time=0.123127 wall=0.42 match=yes
+16:53:07 phases x_phases n=3 r=2 time=0.092165 wall=0.42 match=yes
+16:53:07 phases x_phases n=4 r=2 time=0.066289 wall=0.38 match=yes
+16:53:08 phases x_phases n=1 r=3 time=0.210232 wall=0.42 match=yes
+16:53:08 phases x_phases n=2 r=3 time=0.128721 wall=0.44 match=yes
+16:53:09 phases x_phases n=3 r=3 time=0.085434 wall=0.41 match=yes
+16:53:09 phases x_phases n=4 r=3 time=0.064586 wall=0.38 match=yes
+16:53:09 phase local start
+16:53:12 starting Hadoop: mode=local workers=workers1 (1 nodes)
+16:55:39 Hadoop up
+16:55:51 local mapreduce_java r=1 time=6.691 wall=8.3 job=job_local273933884_0001 match=yes
+16:56:09 local streaming_cpp r=1 time=14.328 wall=14.5 job=job_local1026592185_0001 match=yes
+16:56:28 local prof_streaming r=1 time=14.26 wall=14.4 job=job_local101554067_0001 match=yes
+16:56:39 local mapreduce_java r=2 time=6.646 wall=8.2 job=job_local1572448438_0001 match=yes
+16:56:57 local streaming_cpp r=2 time=13.277 wall=13.4 job=job_local550089398_0001 match=yes
+16:57:14 local prof_streaming r=2 time=13.244 wall=13.4 job=job_local1915989555_0001 match=yes
+16:57:25 local mapreduce_java r=3 time=5.648 wall=7.2 job=job_local65489540_0001 match=yes
+16:57:42 local streaming_cpp r=3 time=13.198 wall=13.4 job=job_local459460413_0001 match=yes
+16:57:59 local prof_streaming r=3 time=13.205 wall=13.3 job=job_local1771607714_0001 match=yes
+16:58:11 local mapreduce_java r=4 time=6.653 wall=8.3 job=job_local502976017_0001 match=yes
+16:58:29 local streaming_cpp r=4 time=14.223 wall=14.4 job=job_local1827004386_0001 match=yes
+16:58:47 local prof_streaming r=4 time=14.359 wall=14.5 job=job_local14397637_0001 match=yes
+16:58:59 local mapreduce_java r=5 time=6.612 wall=8.2 job=job_local246625322_0001 match=yes
+16:59:17 local streaming_cpp r=5 time=14.286 wall=14.4 job=job_local1862501484_0001 match=yes
+16:59:34 local prof_streaming r=5 time=13.186 wall=13.3 job=job_local1062663564_0001 match=yes
+16:59:45 local mapreduce_java r=6 time=5.67 wall=7.2 job=job_local669371287_0001 match=yes
+17:00:02 local streaming_cpp r=6 time=13.337 wall=13.5 job=job_local1782082187_0001 match=yes
+17:00:20 local prof_streaming r=6 time=13.237 wall=13.4 job=job_local140965462_0001 match=yes
+17:00:30 local mapreduce_java r=7 time=5.644 wall=7.3 job=job_local1366393477_0001 match=yes
+17:00:47 local streaming_cpp r=7 time=13.225 wall=13.4 job=job_local1743507381_0001 match=yes
+17:01:05 local prof_streaming r=7 time=13.257 wall=13.4 job=job_local842206356_0001 match=yes
+17:01:16 local mapreduce_java r=8 time=5.647 wall=7.3 job=job_local1016868874_0001 match=yes
+17:01:33 local streaming_cpp r=8 time=13.298 wall=13.4 job=job_local546721525_0001 match=yes
+17:01:50 local prof_streaming r=8 time=13.229 wall=13.4 job=job_local173469682_0001 match=yes
+17:02:01 local mapreduce_java r=9 time=5.623 wall=7.3 job=job_local1839704391_0001 match=yes
+17:02:18 local streaming_cpp r=9 time=13.382 wall=13.5 job=job_local2041862551_0001 match=yes
+17:02:35 local prof_streaming r=9 time=13.213 wall=13.3 job=job_local564748575_0001 match=yes
+17:02:46 local mapreduce_java r=10 time=5.623 wall=7.3 job=job_local933265834_0001 match=yes
+17:03:03 local streaming_cpp r=10 time=13.263 wall=13.4 job=job_local212534657_0001 match=yes
+17:03:20 local prof_streaming r=10 time=13.243 wall=13.4 job=job_local672933434_0001 match=yes
+17:03:44 phase yarn4 start
+17:03:48 starting Hadoop: mode=yarn workers=workers4 (4 nodes)
+17:05:17 Hadoop up
+17:06:13 yarn4 mapreduce_java r=1 time=50.483 wall=52.1 job=job_1794791067415_0001 match=yes
+17:07:08 yarn4 streaming_cpp r=1 time=50.574 wall=50.7 job=job_1794791067415_0002 match=yes
+17:08:00 yarn4 prof_streaming r=1 time=48.554 wall=48.7 job=job_1794791067415_0003 match=no
+17:08:51 yarn4 mapreduce_java r=2 time=45.952 wall=47.6 job=job_1794791067415_0004 match=yes
+17:09:46 yarn4 streaming_cpp r=2 time=51.51 wall=51.6 job=job_1794791067415_0005 match=yes
+17:10:38 yarn4 prof_streaming r=2 time=48.545 wall=48.7 job=job_1794791067415_0006 match=no
+17:11:30 yarn4 mapreduce_java r=3 time=45.937 wall=47.5 job=job_1794791067415_0007 match=yes
+17:12:25 yarn4 streaming_cpp r=3 time=51.538 wall=51.7 job=job_1794791067415_0008 match=yes
+17:13:17 yarn4 prof_streaming r=3 time=48.53 wall=48.7 job=job_1794791067415_0009 match=no
+17:14:08 yarn4 mapreduce_java r=4 time=46.014 wall=47.7 job=job_1794791067415_0010 match=yes
+17:15:00 yarn4 streaming_cpp r=4 time=48.398 wall=48.5 job=job_1794791067415_0011 match=yes
+17:15:54 yarn4 prof_streaming r=4 time=49.67 wall=49.8 job=job_1794791067415_0012 match=no
+17:16:45 yarn4 mapreduce_java r=5 time=45.831 wall=47.5 job=job_1794791067415_0013 match=yes
+17:17:37 yarn4 streaming_cpp r=5 time=48.592 wall=48.7 job=job_1794791067415_0014 match=yes
+17:18:29 yarn4 prof_streaming r=5 time=48.464 wall=48.6 job=job_1794791067415_0015 match=no
+17:18:59 phase yarn1 start
+17:19:06 starting Hadoop: mode=yarn workers=workers1 (1 nodes)
+17:23:33 Hadoop up
+17:26:12 yarn1 mapreduce_java r=1 time=153.196 wall=154.9 job=job_1794792107553_0001 match=yes
+17:28:46 yarn1 streaming_cpp r=1 time=150.136 wall=150.3 job=job_1794792107553_0002 match=yes
+17:31:21 yarn1 mapreduce_java r=2 time=150.156 wall=151.7 job=job_1794792107553_0003 match=yes
+17:33:56 yarn1 streaming_cpp r=2 time=151.366 wall=151.5 job=job_1794792107553_0004 match=yes
+17:36:31 yarn1 mapreduce_java r=3 time=149.694 wall=151.3 job=job_1794792107553_0005 match=yes
+17:39:09 yarn1 streaming_cpp r=3 time=153.358 wall=153.5 job=job_1794792107553_0006 match=yes
+17:41:37 yarn1 mapreduce_java r=4 time=143.106 wall=144.7 job=job_1794792107553_0007 match=yes
+17:44:11 yarn1 streaming_cpp r=4 time=149.98 wall=150.1 job=job_1794792107553_0008 match=yes
+17:46:45 yarn1 mapreduce_java r=5 time=149.286 wall=150.9 job=job_1794792107553_0009 match=yes
+17:49:20 yarn1 streaming_cpp r=5 time=150.74 wall=150.9 job=job_1794792107553_0010 match=yes
+17:49:49 finished: setup build mpi phases local yarn4 yarn1

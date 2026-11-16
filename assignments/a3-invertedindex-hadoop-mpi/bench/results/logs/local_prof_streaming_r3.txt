@@ -1,0 +1,414 @@
+$ hadoop jar ~/hadoop-3.4.1/share/hadoop/tools/lib/hadoop-streaming-3.4.1.jar -files PROF_DIR/cpp/mapreduce/invertedindexes/mapper,PROF_DIR/cpp/mapreduce/invertedindexes/reducer -mapper ./mapper -reducer ./reducer -cmdenv key0=TCP -cmdenv key1=UDP -cmdenv key2=LAN -cmdenv key3=PPP -cmdenv key4=HDLC -input /user/$USER/input/ -output /user/$USER/outputs
+Start time = 
+1794790664.220360381
+2026-11-15 16:57:45,453 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-11-15 16:57:45,733 INFO mapreduce.JobSubmitter: number of splits:169
+2026-11-15 16:57:45,829 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_local1771607714_0001
+2026-11-15 16:57:45,829 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-15 16:57:46,014 INFO mapreduce.Job: The url to track the job: http://localhost:8080/
+2026-11-15 16:57:46,015 INFO mapreduce.Job: Running job: job_local1771607714_0001
+2026-11-15 16:57:46,153 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000000_0
+2026-11-15 16:57:46,402 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000000_0
+2026-11-15 16:57:46,402 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000001_0
+2026-11-15 16:57:46,478 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000001_0
+2026-11-15 16:57:46,478 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000002_0
+2026-11-15 16:57:46,556 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000002_0
+2026-11-15 16:57:46,556 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000003_0
+2026-11-15 16:57:46,622 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000003_0
+2026-11-15 16:57:46,622 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000004_0
+2026-11-15 16:57:46,702 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000004_0
+2026-11-15 16:57:46,702 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000005_0
+2026-11-15 16:57:46,781 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000005_0
+2026-11-15 16:57:46,781 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000006_0
+2026-11-15 16:57:46,853 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000006_0
+2026-11-15 16:57:46,853 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000007_0
+2026-11-15 16:57:46,936 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000007_0
+2026-11-15 16:57:46,936 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000008_0
+2026-11-15 16:57:47,019 INFO mapreduce.Job: Job job_local1771607714_0001 running in uber mode : false
+2026-11-15 16:57:47,020 INFO mapreduce.Job:  map 5% reduce 0%
+2026-11-15 16:57:47,023 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000008_0
+2026-11-15 16:57:47,023 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000009_0
+2026-11-15 16:57:47,094 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000009_0
+2026-11-15 16:57:47,094 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000010_0
+2026-11-15 16:57:47,164 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000010_0
+2026-11-15 16:57:47,164 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000011_0
+2026-11-15 16:57:47,243 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000011_0
+2026-11-15 16:57:47,243 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000012_0
+2026-11-15 16:57:47,315 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000012_0
+2026-11-15 16:57:47,315 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000013_0
+2026-11-15 16:57:47,387 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000013_0
+2026-11-15 16:57:47,387 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000014_0
+2026-11-15 16:57:47,455 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000014_0
+2026-11-15 16:57:47,455 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000015_0
+2026-11-15 16:57:47,531 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000015_0
+2026-11-15 16:57:47,531 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000016_0
+2026-11-15 16:57:47,597 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000016_0
+2026-11-15 16:57:47,597 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000017_0
+2026-11-15 16:57:47,658 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000017_0
+2026-11-15 16:57:47,658 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000018_0
+2026-11-15 16:57:47,725 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000018_0
+2026-11-15 16:57:47,725 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000019_0
+2026-11-15 16:57:47,800 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000019_0
+2026-11-15 16:57:47,800 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000020_0
+2026-11-15 16:57:47,870 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000020_0
+2026-11-15 16:57:47,870 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000021_0
+2026-11-15 16:57:47,942 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000021_0
+2026-11-15 16:57:47,942 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000022_0
+2026-11-15 16:57:48,007 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000022_0
+2026-11-15 16:57:48,007 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000023_0
+2026-11-15 16:57:48,022 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 16:57:48,072 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000023_0
+2026-11-15 16:57:48,073 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000024_0
+2026-11-15 16:57:48,129 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000024_0
+2026-11-15 16:57:48,129 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000025_0
+2026-11-15 16:57:48,203 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000025_0
+2026-11-15 16:57:48,203 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000026_0
+2026-11-15 16:57:48,268 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000026_0
+2026-11-15 16:57:48,268 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000027_0
+2026-11-15 16:57:48,331 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000027_0
+2026-11-15 16:57:48,331 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000028_0
+2026-11-15 16:57:48,388 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000028_0
+2026-11-15 16:57:48,388 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000029_0
+2026-11-15 16:57:48,458 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000029_0
+2026-11-15 16:57:48,458 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000030_0
+2026-11-15 16:57:48,528 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000030_0
+2026-11-15 16:57:48,528 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000031_0
+2026-11-15 16:57:48,590 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000031_0
+2026-11-15 16:57:48,590 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000032_0
+2026-11-15 16:57:48,647 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000032_0
+2026-11-15 16:57:48,647 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000033_0
+2026-11-15 16:57:48,719 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000033_0
+2026-11-15 16:57:48,719 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000034_0
+2026-11-15 16:57:48,786 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000034_0
+2026-11-15 16:57:48,786 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000035_0
+2026-11-15 16:57:48,855 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000035_0
+2026-11-15 16:57:48,855 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000036_0
+2026-11-15 16:57:48,914 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000036_0
+2026-11-15 16:57:48,914 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000037_0
+2026-11-15 16:57:48,976 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000037_0
+2026-11-15 16:57:48,976 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000038_0
+2026-11-15 16:57:49,044 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000038_0
+2026-11-15 16:57:49,044 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000039_0
+2026-11-15 16:57:49,109 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000039_0
+2026-11-15 16:57:49,109 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000040_0
+2026-11-15 16:57:49,172 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000040_0
+2026-11-15 16:57:49,172 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000041_0
+2026-11-15 16:57:49,236 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000041_0
+2026-11-15 16:57:49,236 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000042_0
+2026-11-15 16:57:49,299 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000042_0
+2026-11-15 16:57:49,299 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000043_0
+2026-11-15 16:57:49,362 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000043_0
+2026-11-15 16:57:49,362 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000044_0
+2026-11-15 16:57:49,425 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000044_0
+2026-11-15 16:57:49,425 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000045_0
+2026-11-15 16:57:49,489 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000045_0
+2026-11-15 16:57:49,489 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000046_0
+2026-11-15 16:57:49,544 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000046_0
+2026-11-15 16:57:49,544 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000047_0
+2026-11-15 16:57:49,609 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000047_0
+2026-11-15 16:57:49,609 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000048_0
+2026-11-15 16:57:49,670 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000048_0
+2026-11-15 16:57:49,670 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000049_0
+2026-11-15 16:57:49,731 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000049_0
+2026-11-15 16:57:49,731 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000050_0
+2026-11-15 16:57:49,789 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000050_0
+2026-11-15 16:57:49,789 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000051_0
+2026-11-15 16:57:49,856 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000051_0
+2026-11-15 16:57:49,857 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000052_0
+2026-11-15 16:57:49,914 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000052_0
+2026-11-15 16:57:49,914 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000053_0
+2026-11-15 16:57:49,970 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000053_0
+2026-11-15 16:57:49,970 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000054_0
+2026-11-15 16:57:50,023 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000054_0
+2026-11-15 16:57:50,023 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000055_0
+2026-11-15 16:57:50,024 INFO mapreduce.Job:  map 33% reduce 0%
+2026-11-15 16:57:50,085 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000055_0
+2026-11-15 16:57:50,085 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000056_0
+2026-11-15 16:57:50,141 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000056_0
+2026-11-15 16:57:50,141 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000057_0
+2026-11-15 16:57:50,205 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000057_0
+2026-11-15 16:57:50,205 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000058_0
+2026-11-15 16:57:50,261 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000058_0
+2026-11-15 16:57:50,261 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000059_0
+2026-11-15 16:57:50,318 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000059_0
+2026-11-15 16:57:50,319 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000060_0
+2026-11-15 16:57:50,373 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000060_0
+2026-11-15 16:57:50,373 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000061_0
+2026-11-15 16:57:50,437 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000061_0
+2026-11-15 16:57:50,437 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000062_0
+2026-11-15 16:57:50,496 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000062_0
+2026-11-15 16:57:50,496 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000063_0
+2026-11-15 16:57:50,558 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000063_0
+2026-11-15 16:57:50,558 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000064_0
+2026-11-15 16:57:50,618 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000064_0
+2026-11-15 16:57:50,619 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000065_0
+2026-11-15 16:57:50,672 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000065_0
+2026-11-15 16:57:50,672 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000066_0
+2026-11-15 16:57:50,727 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000066_0
+2026-11-15 16:57:50,727 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000067_0
+2026-11-15 16:57:50,790 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000067_0
+2026-11-15 16:57:50,790 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000068_0
+2026-11-15 16:57:50,850 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000068_0
+2026-11-15 16:57:50,850 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000069_0
+2026-11-15 16:57:50,913 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000069_0
+2026-11-15 16:57:50,913 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000070_0
+2026-11-15 16:57:50,965 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000070_0
+2026-11-15 16:57:50,965 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000071_0
+2026-11-15 16:57:51,024 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000071_0
+2026-11-15 16:57:51,024 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000072_0
+2026-11-15 16:57:51,024 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-15 16:57:51,080 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000072_0
+2026-11-15 16:57:51,080 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000073_0
+2026-11-15 16:57:51,141 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000073_0
+2026-11-15 16:57:51,141 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000074_0
+2026-11-15 16:57:51,197 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000074_0
+2026-11-15 16:57:51,197 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000075_0
+2026-11-15 16:57:51,266 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000075_0
+2026-11-15 16:57:51,266 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000076_0
+2026-11-15 16:57:51,326 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000076_0
+2026-11-15 16:57:51,326 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000077_0
+2026-11-15 16:57:51,387 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000077_0
+2026-11-15 16:57:51,387 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000078_0
+2026-11-15 16:57:51,439 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000078_0
+2026-11-15 16:57:51,439 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000079_0
+2026-11-15 16:57:51,505 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000079_0
+2026-11-15 16:57:51,505 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000080_0
+2026-11-15 16:57:51,555 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000080_0
+2026-11-15 16:57:51,555 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000081_0
+2026-11-15 16:57:51,619 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000081_0
+2026-11-15 16:57:51,619 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000082_0
+2026-11-15 16:57:51,676 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000082_0
+2026-11-15 16:57:51,676 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000083_0
+2026-11-15 16:57:51,737 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000083_0
+2026-11-15 16:57:51,737 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000084_0
+2026-11-15 16:57:51,793 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000084_0
+2026-11-15 16:57:51,793 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000085_0
+2026-11-15 16:57:51,853 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000085_0
+2026-11-15 16:57:51,853 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000086_0
+2026-11-15 16:57:51,917 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000086_0
+2026-11-15 16:57:51,917 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000087_0
+2026-11-15 16:57:51,985 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000087_0
+2026-11-15 16:57:51,985 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000088_0
+2026-11-15 16:57:52,039 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000088_0
+2026-11-15 16:57:52,039 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000089_0
+2026-11-15 16:57:52,105 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000089_0
+2026-11-15 16:57:52,105 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000090_0
+2026-11-15 16:57:52,163 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000090_0
+2026-11-15 16:57:52,163 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000091_0
+2026-11-15 16:57:52,227 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000091_0
+2026-11-15 16:57:52,227 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000092_0
+2026-11-15 16:57:52,292 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000092_0
+2026-11-15 16:57:52,292 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000093_0
+2026-11-15 16:57:52,357 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000093_0
+2026-11-15 16:57:52,357 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000094_0
+2026-11-15 16:57:52,407 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000094_0
+2026-11-15 16:57:52,408 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000095_0
+2026-11-15 16:57:52,476 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000095_0
+2026-11-15 16:57:52,476 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000096_0
+2026-11-15 16:57:52,533 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000096_0
+2026-11-15 16:57:52,533 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000097_0
+2026-11-15 16:57:52,595 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000097_0
+2026-11-15 16:57:52,595 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000098_0
+2026-11-15 16:57:52,655 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000098_0
+2026-11-15 16:57:52,655 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000099_0
+2026-11-15 16:57:52,724 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000099_0
+2026-11-15 16:57:52,724 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000100_0
+2026-11-15 16:57:52,783 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000100_0
+2026-11-15 16:57:52,783 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000101_0
+2026-11-15 16:57:52,844 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000101_0
+2026-11-15 16:57:52,844 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000102_0
+2026-11-15 16:57:52,902 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000102_0
+2026-11-15 16:57:52,902 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000103_0
+2026-11-15 16:57:52,952 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000103_0
+2026-11-15 16:57:52,952 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000104_0
+2026-11-15 16:57:53,003 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000104_0
+2026-11-15 16:57:53,003 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000105_0
+2026-11-15 16:57:53,053 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000105_0
+2026-11-15 16:57:53,053 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000106_0
+2026-11-15 16:57:53,101 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000106_0
+2026-11-15 16:57:53,101 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000107_0
+2026-11-15 16:57:53,158 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000107_0
+2026-11-15 16:57:53,158 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000108_0
+2026-11-15 16:57:53,225 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000108_0
+2026-11-15 16:57:53,225 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000109_0
+2026-11-15 16:57:53,292 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000109_0
+2026-11-15 16:57:53,292 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000110_0
+2026-11-15 16:57:53,361 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000110_0
+2026-11-15 16:57:53,361 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000111_0
+2026-11-15 16:57:53,435 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000111_0
+2026-11-15 16:57:53,435 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000112_0
+2026-11-15 16:57:53,499 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000112_0
+2026-11-15 16:57:53,499 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000113_0
+2026-11-15 16:57:53,563 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000113_0
+2026-11-15 16:57:53,563 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000114_0
+2026-11-15 16:57:53,620 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000114_0
+2026-11-15 16:57:53,620 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000115_0
+2026-11-15 16:57:53,683 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000115_0
+2026-11-15 16:57:53,683 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000116_0
+2026-11-15 16:57:53,739 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000116_0
+2026-11-15 16:57:53,739 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000117_0
+2026-11-15 16:57:53,793 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000117_0
+2026-11-15 16:57:53,793 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000118_0
+2026-11-15 16:57:53,849 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000118_0
+2026-11-15 16:57:53,849 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000119_0
+2026-11-15 16:57:53,899 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000119_0
+2026-11-15 16:57:53,899 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000120_0
+2026-11-15 16:57:53,951 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000120_0
+2026-11-15 16:57:53,951 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000121_0
+2026-11-15 16:57:54,002 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000121_0
+2026-11-15 16:57:54,002 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000122_0
+2026-11-15 16:57:54,060 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000122_0
+2026-11-15 16:57:54,060 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000123_0
+2026-11-15 16:57:54,116 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000123_0
+2026-11-15 16:57:54,117 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000124_0
+2026-11-15 16:57:54,172 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000124_0
+2026-11-15 16:57:54,172 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000125_0
+2026-11-15 16:57:54,229 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000125_0
+2026-11-15 16:57:54,229 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000126_0
+2026-11-15 16:57:54,283 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000126_0
+2026-11-15 16:57:54,283 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000127_0
+2026-11-15 16:57:54,346 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000127_0
+2026-11-15 16:57:54,346 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000128_0
+2026-11-15 16:57:54,401 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000128_0
+2026-11-15 16:57:54,401 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000129_0
+2026-11-15 16:57:54,464 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000129_0
+2026-11-15 16:57:54,464 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000130_0
+2026-11-15 16:57:54,524 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000130_0
+2026-11-15 16:57:54,524 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000131_0
+2026-11-15 16:57:54,587 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000131_0
+2026-11-15 16:57:54,587 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000132_0
+2026-11-15 16:57:54,643 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000132_0
+2026-11-15 16:57:54,643 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000133_0
+2026-11-15 16:57:54,697 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000133_0
+2026-11-15 16:57:54,697 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000134_0
+2026-11-15 16:57:54,748 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000134_0
+2026-11-15 16:57:54,748 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000135_0
+2026-11-15 16:57:54,806 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000135_0
+2026-11-15 16:57:54,806 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000136_0
+2026-11-15 16:57:54,864 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000136_0
+2026-11-15 16:57:54,864 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000137_0
+2026-11-15 16:57:54,925 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000137_0
+2026-11-15 16:57:54,925 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000138_0
+2026-11-15 16:57:54,978 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000138_0
+2026-11-15 16:57:54,978 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000139_0
+2026-11-15 16:57:55,036 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000139_0
+2026-11-15 16:57:55,036 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000140_0
+2026-11-15 16:57:55,088 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000140_0
+2026-11-15 16:57:55,088 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000141_0
+2026-11-15 16:57:55,145 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000141_0
+2026-11-15 16:57:55,145 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000142_0
+2026-11-15 16:57:55,198 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000142_0
+2026-11-15 16:57:55,198 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000143_0
+2026-11-15 16:57:55,255 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000143_0
+2026-11-15 16:57:55,255 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000144_0
+2026-11-15 16:57:55,306 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000144_0
+2026-11-15 16:57:55,306 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000145_0
+2026-11-15 16:57:55,363 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000145_0
+2026-11-15 16:57:55,363 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000146_0
+2026-11-15 16:57:55,420 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000146_0
+2026-11-15 16:57:55,420 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000147_0
+2026-11-15 16:57:55,477 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000147_0
+2026-11-15 16:57:55,477 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000148_0
+2026-11-15 16:57:55,520 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000148_0
+2026-11-15 16:57:55,520 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000149_0
+2026-11-15 16:57:55,579 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000149_0
+2026-11-15 16:57:55,579 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000150_0
+2026-11-15 16:57:55,622 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000150_0
+2026-11-15 16:57:55,622 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000151_0
+2026-11-15 16:57:55,675 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000151_0
+2026-11-15 16:57:55,675 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000152_0
+2026-11-15 16:57:55,726 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000152_0
+2026-11-15 16:57:55,726 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000153_0
+2026-11-15 16:57:55,785 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000153_0
+2026-11-15 16:57:55,785 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000154_0
+2026-11-15 16:57:55,841 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000154_0
+2026-11-15 16:57:55,841 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000155_0
+2026-11-15 16:57:55,908 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000155_0
+2026-11-15 16:57:55,908 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000156_0
+2026-11-15 16:57:55,966 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000156_0
+2026-11-15 16:57:55,966 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000157_0
+2026-11-15 16:57:56,020 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000157_0
+2026-11-15 16:57:56,020 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000158_0
+2026-11-15 16:57:56,073 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000158_0
+2026-11-15 16:57:56,073 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000159_0
+2026-11-15 16:57:56,127 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000159_0
+2026-11-15 16:57:56,127 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000160_0
+2026-11-15 16:57:56,177 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000160_0
+2026-11-15 16:57:56,177 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000161_0
+2026-11-15 16:57:56,231 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000161_0
+2026-11-15 16:57:56,231 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000162_0
+2026-11-15 16:57:56,276 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000162_0
+2026-11-15 16:57:56,276 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000163_0
+2026-11-15 16:57:56,332 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000163_0
+2026-11-15 16:57:56,332 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000164_0
+2026-11-15 16:57:56,380 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000164_0
+2026-11-15 16:57:56,380 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000165_0
+2026-11-15 16:57:56,429 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000165_0
+2026-11-15 16:57:56,429 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000166_0
+2026-11-15 16:57:56,481 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000166_0
+2026-11-15 16:57:56,481 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000167_0
+2026-11-15 16:57:56,536 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000167_0
+2026-11-15 16:57:56,536 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_m_000168_0
+2026-11-15 16:57:56,587 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_m_000168_0
+2026-11-15 16:57:56,592 INFO mapred.LocalJobRunner: Starting task: attempt_local1771607714_0001_r_000000_0
+2026-11-15 16:57:56,628 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-11-15 16:57:56,705 WARN io.ReadaheadPool: Failed readahead on ifile
+EBADF: Bad file descriptor
+2026-11-15 16:57:56,751 WARN io.ReadaheadPool: Failed readahead on ifile
+EBADF: Bad file descriptor
+2026-11-15 16:57:56,928 INFO mapred.LocalJobRunner: Finishing task: attempt_local1771607714_0001_r_000000_0
+2026-11-15 16:57:57,029 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-15 16:57:57,030 INFO mapreduce.Job: Job job_local1771607714_0001 completed successfully
+2026-11-15 16:57:57,066 INFO mapreduce.Job: Counters: 36
+	File System Counters
+		FILE: Number of bytes read=95667574
+		FILE: Number of bytes written=161446743
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1494482337
+		HDFS: Number of bytes written=2283
+		HDFS: Number of read operations=29583
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=172
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=299992
+		Map output records=160
+		Map output bytes=2903
+		Map output materialized bytes=4237
+		Input split bytes=19067
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=5
+		Reduce shuffle bytes=4237
+		Reduce input records=160
+		Reduce output records=5
+		Spilled Records=320
+		Shuffled Maps =169
+		Failed Shuffles=0
+		Merged Map outputs=169
+		GC time elapsed (ms)=256
+		Total committed heap usage (bytes)=154121797632
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=11463932
+	File Output Format Counters 
+		Bytes Written=2283
+2026-11-15 16:57:57,066 INFO streaming.StreamJob: Output directory: /user/USER/outputs
+End time = 
+1794790677.425053882
+$ hdfs dfs -cat /user/$USER/outputs/part-00000
+HDLC	rfc1122.txt 1 rfc1662.txt 4 rfc2863.txt 3 rfc2865.txt 1 rfc891.txt 2 rfc907.txt 2 
+LAN	rfc1044.txt 1 rfc1122.txt 10 rfc1123.txt 1 rfc1155.txt 2 rfc1212.txt 5 rfc1213.txt 5 rfc1559.txt 3 rfc1629.txt 3 rfc1658.txt 5 rfc1659.txt 5 rfc1660.txt 5 rfc1661.txt 1 rfc1694.txt 7 rfc1724.txt 3 rfc1748.txt 6 rfc2067.txt 17 rfc2115.txt 2 rfc2348.txt 1 rfc2427.txt 11 rfc2613.txt 1 rfc2895.txt 4 rfc3461.txt 1 rfc4862.txt 1 rfc5321.txt 2 rfc950.txt 12 
+PPP	rfc1659.txt 1 rfc1661.txt 40 rfc1662.txt 22 rfc1762.txt 19 rfc1981.txt 1 rfc1989.txt 26 rfc1990.txt 72 rfc1994.txt 21 rfc2115.txt 1 rfc2427.txt 1 rfc2460.txt 3 rfc2863.txt 12 rfc2865.txt 16 rfc4861.txt 1 rfc4862.txt 1 rfc4941.txt 2 rfc5036.txt 2 rfc5072.txt 61 rfc5531.txt 1 
+TCP	rfc1001.txt 123 rfc1002.txt 38 rfc1006.txt 24 rfc1034.txt 5 rfc1035.txt 12 rfc1042.txt 3 rfc1044.txt 2 rfc1055.txt 3 rfc1122.txt 221 rfc1123.txt 41 rfc1132.txt 2 rfc1155.txt 1 rfc1184.txt 2 rfc1188.txt 2 rfc1191.txt 25 rfc1201.txt 2 rfc1213.txt 33 rfc1288.txt 2 rfc1356.txt 3 rfc1390.txt 2 rfc1658.txt 1 rfc1772.txt 5 rfc1870.txt 1 rfc1939.txt 8 rfc1981.txt 18 rfc2067.txt 1 rfc2132.txt 11 rfc2289.txt 1 rfc2355.txt 2 rfc2460.txt 12 rfc2741.txt 8 rfc2865.txt 10 rfc2895.txt 3 rfc2920.txt 9 rfc3550.txt 1 rfc3551.txt 6 rfc3801.txt 3 rfc3912.txt 3 rfc3986.txt 2 rfc4271.txt 126 rfc4456.txt 1 rfc4861.txt 9 rfc4862.txt 7 rfc4941.txt 1 rfc5036.txt 58 rfc5065.txt 2 rfc5321.txt 10 rfc5322.txt 1 rfc5531.txt 3 rfc5681.txt 83 rfc5730.txt 1 rfc5734.txt 42 rfc6152.txt 1 rfc791.txt 12 rfc792.txt 3 rfc793.txt 278 rfc854.txt 10 rfc862.txt 3 rfc863.txt 3 rfc864.txt 5 rfc865.txt 3 rfc866.txt 3 rfc867.txt 3 rfc868.txt 1 rfc894.txt 2 rfc895.txt 2 rfc907.txt 1 rfc919.txt 1 rfc922.txt 1 rfc959.txt 5 
+UDP	rfc1001.txt 33 rfc1002.txt 50 rfc1034.txt 2 rfc1035.txt 13 rfc1055.txt 1 rfc1122.txt 65 rfc1123.txt 25 rfc1191.txt 3 rfc1213.txt 19 rfc1350.txt 3 rfc1542.txt 21 rfc1629.txt 1 rfc1981.txt 3 rfc2131.txt 5 rfc2132.txt 1 rfc2348.txt 1 rfc2453.txt 2 rfc2460.txt 8 rfc2865.txt 24 rfc2895.txt 3 rfc3411.txt 2 rfc3417.txt 12 rfc3550.txt 15 rfc3551.txt 4 rfc4502.txt 5 rfc4862.txt 2 rfc5036.txt 10 rfc5531.txt 2 rfc768.txt 6 rfc791.txt 2 rfc792.txt 3 rfc862.txt 3 rfc863.txt 3 rfc864.txt 4 rfc865.txt 3 rfc866.txt 3 rfc867.txt 3 rfc868.txt 1 rfc950.txt 1 rfc951.txt 11 
+
+time_ok

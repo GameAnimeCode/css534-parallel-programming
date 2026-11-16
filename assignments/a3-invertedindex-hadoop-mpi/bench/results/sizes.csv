@@ -1,0 +1,17 @@
+program,owner,file,bytes
+mapreduce_java,mine,InvertedIndexes.class,2545
+mapreduce_java,mine,InvertedIndexes$Map.class,3369
+mapreduce_java,mine,InvertedIndexes$Reduce.class,2957
+mapreduce_java,mine,invertedindexes.jar,4913
+streaming_cpp,mine,mapper,30952
+streaming_cpp,mine,reducer,30120
+mpijava,mine,InvertedIndexing.class,3925
+mpi_cpp,mine,invertedindexes,139216
+mapreduce_java,professor,InvertedIndexes.class,2545
+mapreduce_java,professor,InvertedIndexes$Map.class,3369
+mapreduce_java,professor,InvertedIndexes$Reduce.class,2957
+mapreduce_java,professor,invertedindexes.jar,4913
+streaming_cpp,professor,mapper,28824
+streaming_cpp,professor,reducer,29520
+mpijava,professor,InvertedIndexing.class,3925
+mpi_cpp,professor,invertedindexes,81648

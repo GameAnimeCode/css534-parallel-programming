@@ -1,0 +1,5 @@
+idx,program,local,n1,n4
+0,mapreduce_java,5.6590,149.6940,45.9520
+1,streaming_cpp,13.3175,150.7400,50.5740
+2,mpijava,,0.6050,0.2930
+3,mpi_cpp,,0.2091,0.0826

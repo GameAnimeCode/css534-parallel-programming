@@ -1,0 +1,4 @@
+rep 1: 169 mapper runs in 1.388601415 s
+rep 2: 169 mapper runs in 1.222980200 s
+rep 3: 169 mapper runs in 1.277289030 s
+169 /bin/true runs in .467769122 s
