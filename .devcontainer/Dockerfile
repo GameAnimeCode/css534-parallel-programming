@@ -55,6 +55,9 @@ RUN quarto install tinytex --no-prompt && \
   ~/.TinyTeX/bin/*/tlmgr update --self && \
   ~/.TinyTeX/bin/*/tlmgr install pgfplots lm luatexbase
 
+# lizard counts cyclomatic complexity (CCN) for the programmability tables.
+RUN pip install --user --no-cache-dir lizard==1.26.0
+
 # Install Oh My Zsh, Powerlevel10k, and ZSH plugins manually
 RUN git clone --depth=1 https://github.com/ohmyzsh/ohmyzsh.git /home/vscode/.oh-my-zsh && \
   git clone --depth=1 https://github.com/romkatv/powerlevel10k.git /home/vscode/.oh-my-zsh/custom/themes/powerlevel10k && \
