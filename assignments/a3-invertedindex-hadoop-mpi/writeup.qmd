@@ -23,7 +23,7 @@ filters:
 % Name, last name, ID, and email are NOT set here. scripts/build-writeup.sh
 % injects them at build time from .local/student.env, so they stay out of git.
 \newcommand{\courseName}{CSS 534: Parallel Programming in Grid and Cloud}
-\newcommand{\dueDate}{Month DD, YYYY}
+\newcommand{\dueDate}{November 16, 2026}
 \newcommand{\asgTitle}{Program 3: Inverted Indexing with Hadoop Streaming and MPI}
 \newcommand{\codeRepo}{\url{https://github.com/GameAnimeCode/css534-parallel-programming}}
 
@@ -37,15 +37,336 @@ filters:
 \end{center}
 ```
 
-Start your introduction or response here.
+## 0. Abstract
 
-## Section heading
+> An inverted index maps each keyword to the files that contain it, with the number of times it appears in each file. My two implementations of it are both written in C++. One version is a Hadoop Streaming mapper and reducer and the other is an MPI program, and I timed both next to the professor's Java MapReduce and mpiJava versions on CSSMPI-12 to CSSMPI-15. All versions were run against the 169 RFC files with the keywords TCP, UDP, LAN, PPP and HDLC, and the output from each run was compared with the professor's `rfc-part-00000`. Times are medians. The C++ MPI version ran in 0.209s on one node and 0.083s on four nodes. Hadoop Streaming ran in 13.32s in Single mode, 150.74s on one YARN node and 50.57s on four nodes. Since each of the 169 map tasks takes around 5 seconds in its own container on YARN, four nodes outperform one node, but Single mode remains faster than YARN.
 
-Body text. Code and results go here, for example:
+## 1. Parallelization Strategy
+
+### 1.1 Hadoop Streaming
+
+> Hadoop Streaming executes `mapper` once per input split and streams the split's lines into the mapper's `stdin`. Every RFC file has less data than a single HDFS block, so every file becomes its own map task (@fig-flow, top). The mapper retrieves at most five keywords from the `key0` to `key4` environment variables, which `run.sh` sets with `-cmdenv`. It also retrieves the file name from `mapreduce_map_input_file`, but keeps only the portion after the final `/`. The mapper then splits each line on whitespace and stores the number of exact matches for each keyword in an `unordered_map`. When it finishes reading its input, it prints `keyword<TAB>filename count` for every keyword it found, so no matter how large the input, a map task produces at most five output lines.
+>
+> Hadoop first sorts the mapper output by key, then feeds the sorted lines to `reducer`, so all the lines for one keyword reach the reducer together. The reducer parses each line and adds its count to that file's total in a `std::map`. When the keyword switches, the reducer prints the completed list as `keyword<TAB>file count file count ...` and clears the map. After its input ends, it prints the last keyword. The sum only matters if a file is split across map tasks; with whole files, each total is a single count. A line without a tab, a space, or an integer count stops the reducer with an error instead of printing a wrong list.
+
+### 1.2 MPI
+
+> All ranks list the input directory using `fs::directory_iterator` and sort the names, so they get the same order regardless of rank without any messages (@fig-flow, bottom). The files for rank `r` are `r`, `r + n`, `r + 2n`, etc., just like the professor's mpiJava code, and @tbl-mpi-phases shows how evenly this spreads the bytes across ranks. Each rank counts the keywords in its files in the same manner as the mapper and appends ` filename count` to one string per keyword.
+>
+> The reduce runs once for each keyword. Because MPI has no way to pass a `std::string` object the way mpiJava passes `MPI.OBJECT`, each worker converts its list into its length (`MPI_INT`) followed by all of the characters in the list (`MPI_CHAR`). Rank 0 receives from ranks 1, 2 and 3 in that order. It sizes a new string from the length, receives into it, and appends it, so rank 0's files come first in the printed lists. Only rank 0 prints. Any number of keywords can be passed from `argv[2]` onward, and the timer starts before the directory listing, at the same point as in the professor's mpiJava version.
+
+![Data flow of the two C++ versions](figures/data-flow.drawio.svg){#fig-flow width=100% fig-pos="H"}
+
+## 2. Source Code
+
+### 2.1 `mapper.cpp`
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
 
 ```cpp
-#pragma omp parallel for reduction(+ : sum)
-for (int i = 0; i < n; i++) {
-  sum += data[i];
-}
+{{< include src/mapreduce/mapper.cpp >}}
 ```
+
+```{=latex}
+\end{quote}
+```
+
+### 2.2 `reducer.cpp`
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```cpp
+{{< include src/mapreduce/reducer.cpp >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 2.3 `invertedindexes.cpp`
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```cpp
+{{< include src/mpi/invertedindexes.cpp >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+## 3. Execution Output
+
+```{=latex}
+\begin{quote}\vspace{-15pt}
+```
+
+::: {.callout-note title="Use of AI"}
+I used AI to generate the benchmark scripts in `bench/`, which run the four programs, check every output, and count the programmability numbers based on my code and instructions. I then ran these scripts on CSSMPI to collect the data and compile it into the tables and charts shown below.
+:::
+
+```{=latex}
+\end{quote}
+```
+
+> I ran everything on CSSMPI-12 through CSSMPI-15, the same four-node cluster for both Hadoop and MPI. CSSMPI-12 was the Hadoop master and also MPI rank 0; it has an Intel Xeon Platinum 8358P CPU. Each of the remaining three has a Xeon Gold 6248. Each node has five physical cores with two hyperthreads per core. I used `g++` 11.5.0, OpenJDK 17.0.20, Hadoop 3.4.1 and MPICH2 1.2.1p1, and compiled with the course's own `Makefile`s (the streaming one passes `-O3`, the MPI one no flag), `compile.sh` and `javac`. The raw log files are in `bench/results/` (on GitHub), with `USER` replacing my login name.
+>
+> Hadoop mode was selected by copying either `mapred-site.xml.hadoop` (for Single) or `mapred-site.xml.yarn` over `mapred-site.xml`. Similarly, the node count came from copying `workers1` or `workers4` over `workers`. The job ID of each run confirmed its mode: Single-mode jobs were named `job_local...`, while those on YARN were `job_<digits>_...`. Rather than using `all-rfc.sh`, which reformats HDFS before every job, I started the cluster once for each mode and then ran the job command from `run.sh` repeatedly, deleting the output directory between runs. The first job after startup was slower (50.48s for MapReduce on 4 nodes, against a median of 45.95s), so timing with `all-rfc.sh` would likely give somewhat higher YARN numbers. The MPI ring listed CSSMPI-13 to CSSMPI-15 in `~/mpd.hosts`, so 4 ranks landed one per node and 1 rank ran on CSSMPI-12.
+
+### 3.1 Output Comparison
+
+> Each run's output was compared against the professor's `rfc-part-00000` as a sorted list of (keyword, file, count) tuples, since the order of the files within a line varies by version (@tbl-verify). The reference has 160 entries.
+
+{{< include bench/results/tables/verify.md >}}
+
+> The professor's streaming `mapper` produces just the file name in Single mode, but the full `hdfs://cssmpi12.uwb.edu:58420/user/USER/input/rfc1122.txt` path on YARN, so his YARN outputs only match once the paths are cut to the base name. This is why my `getInputFileName()` keeps only what comes after the last `/`. Since `emits[j]` starts as a null `String`, mpiJava begins each list with `null`, and the comparison drops that token.
+>
+> The first YARN run on 4 nodes, from `bench/results/logs/` without counters:
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+{{< include bench/results/snapshots/streaming_yarn4.txt >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+> The first MPI run on 4 ranks:
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+{{< include bench/results/snapshots/mpi_n4.txt >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 3.2 Performance Table
+
+> @tbl-performance is the handout's table. As in the handout, each cell is the elapsed time the program reports: `Elapsed time` around the call to `JobClient.runJob` for MapReduce, the `Start time` and `End time` lines that `run.sh` prints around the job for Hadoop Streaming, and the program's own timer for MPI. Because CSSMPI is shared with other users, each cell gives the median of its runs, with the mean of the same runs in parentheses. Single mode and MPI have ten runs per cell; because time before the due date was limited, the YARN cells have five runs instead of ten. The runs go in rounds, each running every program in the cell once, so the programs alternate and meet the same load. @fig-performance shows the medians on a logarithmic scale, and @tbl-handout reproduces the professor's times for comparison.
+
+{{< include bench/results/tables/performance.md >}}
+
+{{< include bench/results/tables/handout.md >}}
+
+::: {#fig-performance fig-pos="H"}
+
+```{=latex}
+\pgfplotstableread[col sep=comma]{bench/results/summary/performance.csv}\perftable
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=9pt, width=0.95\linewidth, height=6cm, ymode=log, log origin=infty,
+  ymin=0.05, ymax=200, ylabel={Median time (s)}, xtick={0,1,2,3}, xmin=-0.5, xmax=3.5,
+  xticklabels={MapReduce (Java), Streaming (C++), mpiJava, MPI (C++)},
+  tick label style={font=\footnotesize}, label style={font=\small}, grid=major, grid style={gray!25},
+  unbounded coords=discard, area legend, legend style={font=\scriptsize, at={(0.98,0.97)}, anchor=north east}]
+  \addplot[fill=gray!50] table[x=idx, y=local]{\perftable};
+  \addplot[fill=blue!45] table[x=idx, y=n1]{\perftable};
+  \addplot[fill=orange!70] table[x=idx, y=n4]{\perftable};
+  \legend{Single, 1 node, 4 nodes}
+\end{axis}
+\end{tikzpicture}
+```
+
+Median time by program and cell.
+
+:::
+
+> MPI was the fastest in all of the cells it had: C++ MPI took 0.083 seconds on four nodes and mpiJava 0.293 seconds, while the faster Hadoop job took 45.95 seconds. Both MPI versions also ran faster with more nodes, by 2.53 times for C++ and 2.06 times for mpiJava from one node to four. For Hadoop, Single mode was the fastest configuration (5.66 seconds for MapReduce, 13.32 seconds for Streaming). YARN on one node took 149.69 and 150.74 seconds, and adding three nodes cut that by 3.26 and 2.98 times, down to 45.95 and 50.57 seconds, which is still 8.1 and 3.8 times slower than Single mode.
+>
+> Compared with @tbl-handout, my Single, 4-node and MPI times were all lower than the professor's. My 1-node YARN times are the exception: 149.69s and 150.74s, 41% and 40% higher than his 105.97s and 107.49s. @tbl-hadoop-phases shows that about 3.9 map tasks ran at the same time on a single node. The handout does not say how many ran at the same time in his runs, so I am unable to determine what caused the difference.
+
+### 3.3 Where the Time Goes
+
+> @tbl-hadoop-phases splits each Hadoop job using the timestamps in the client log. The Submit phase spans from the client's first log entry to the `Running job` entry, the Map phase runs from there to the end of the map phase, and the Reduce phase continues from there until the entry indicating the job `completed successfully`. On YARN, the `map 100%` line marks the end of the map phase. In Single mode this line may print before all maps have completed, so the map phase ends where the log starts the reduce task instead. Maps is the number of launched map tasks, Task is the total time spent running map tasks divided by the number of tasks, and Busy is the total map task time divided by the map phase time, which is the average number of map tasks running at once.
+
+{{< include bench/results/tables/hadoop_phases.md >}}
+
+> Each job was made up of 169 map tasks, one per file. In Single mode, these tasks run sequentially within the client JVM: each task took 0.03 seconds for MapReduce and 0.06 seconds for Streaming. On YARN, each task runs in its own container with its own JVM, and took 3.33 to 3.35 seconds on one node and 5.21 to 5.39 seconds on four nodes. Most of this time is spent outside the CPU: on four nodes the jobs' `CPU time spent` counters were between 136 and 150 seconds, against 881 to 911 seconds of total map task time, or 15% to 17%. Busy shows how many tasks ran concurrently, about 3.9 on one node and 19.7 on four nodes, so the map phase is roughly 169 times the task time divided by Busy: 146.0 seconds on one node and 44.7 seconds on four nodes for MapReduce. Adding nodes adds containers that run simultaneously, but it does nothing to reduce the startup cost of each individual task, so four nodes remain slower than Single mode. Treating Submit and Reduce as the serial part, Amdahl's law predicts a speedup of 3.74 from one node to four for MapReduce, against the measured 3.26, because each task also got slower on four nodes (see [Appendix A](#sec-amdahl)).
+>
+> In Single mode, Streaming's tasks take twice as long as MapReduce's. To determine how much of this is due to my mapper, I ran `./mapper` once per RFC file in a shell loop on CSSMPI-12, with the same environment variables that Hadoop sets. The 169 runs took 1.22 to 1.39 seconds in total over three repeats (`bench/results/mapper_loop.txt`). Compared to the 10.5 seconds of the Streaming map phase, about 9 seconds of it is Hadoop's own per-task overhead for Streaming, outside my mapper.
+
+> The two Hadoop timers do not cover the same span. MapReduce's timer begins inside the client JVM after Hadoop has loaded, so the whole command takes about 1.6 seconds longer than the program reports. `run.sh` prints `Start time` before `hadoop jar` starts, so the Streaming times already account for the client, and the two differ by 0.13 seconds. By wall time, Single mode takes 7.28 seconds for MapReduce and 13.45 seconds for Streaming.
+
+```{=latex}
+\needspace{10\baselineskip}
+```
+
+{{< include bench/results/tables/mpi.md >}}
+
+{{< include bench/results/tables/mpi_phases.md >}}
+
+> @tbl-mpi adds runs with 2 and 3 ranks, and the wall time of the whole `mpirun` command. C++ MPI drops from 0.209s to 0.083s, a 2.53 speedup on 4 ranks, while mpiJava drops from 0.605s to 0.293s, a 2.06 speedup. mpiJava was about 2.9 times slower than C++ on 1 rank and about 3.5 times slower on 4 ranks. The MPI timers begin after `MPI_Init` or `MPI.Init`, so the wall time adds `mpirun` and process startup, and at 4 ranks that startup is about four times the work itself. The C++ command takes 0.425 seconds on 1 rank and 0.405 seconds on 4, only 5% faster. mpiJava, which starts one JVM per rank, goes from 0.947 to 0.724 seconds.
+>
+> @tbl-mpi-phases comes from 3 separate runs of a timed copy of the program, which adds `MPI_Wtime()` around the map and reduce loops and reports each rank's file count and bytes read. Most of the time is spent in the map: 1 rank took 0.207 seconds to read the 11.5MB of input. On 4 ranks, the busiest rank mapped for 0.061 seconds and the least busy for 0.048 seconds, as the amount of data varied by rank (2.5MB to 3.1MB), and the run waits for the busiest rank. With only two small messages per worker per keyword, the reduce stayed under 0.01 seconds. The map alone speeds up 3.4 times on 4 ranks (0.207 to 0.061 seconds), short of a perfect four-fold because of the uneven split. These three runs had a median total of 0.066 seconds on 4 ranks, less than the 0.083 seconds in @tbl-mpi, whose ten runs ranged from 0.067 to 0.121 seconds. At this size the difference between runs is larger than the time lost to the uneven split, so the 2.53 speedup in @tbl-mpi says less than the map times do. With the directory listing, sort and reduce as the serial part, Amdahl's law predicts 3.86 on 4 ranks (see [Appendix A](#sec-amdahl)).
+
+### 3.4 Professor's Binaries
+
+> The professor's C++ MPI binary is read-protected (`-rwx------`), so `mpirun` stopped with a `Permission denied` error and it could not be timed. His mpiJava `.class` file is also read-protected, so the mpiJava timings came from my compile of his readable `InvertedIndexing.java`. MapReduce (Java) uses his `compile.sh` script on his `InvertedIndexes.java`. The professor's streaming `mapper` and `reducer` are both readable, so they ran from the class directory through `-files`, alternating with mine (@tbl-reference). I skipped them on one node to save time.
+
+{{< include bench/results/tables/reference.md >}}
+
+> In Single mode, the two streaming versions were within 1% of each other (13.24 seconds for the professor's and 13.32 seconds for mine). On 4 nodes, his finished 4% quicker by median (48.55s vs 50.57s), with each version run 5 times. His times ranged from 48.46 to 49.67 seconds and mine from 48.40 to 51.54 seconds, so the ranges overlap.
+
+### 3.5 Programmability
+
+> @tbl-programmability is the handout's Step 4 table. It was generated by `bench/programmability.py`, and `bench/results/programmability_lines.txt` lists every line that was counted as boilerplate.
+>
+> - **LoC:** the lines remaining after comments and blank lines have been removed. Hadoop Streaming combines `mapper.cpp` and `reducer.cpp` into one count, while MPI (C++) counts `invertedindexes.cpp` but excludes the course's `Timer.cpp`. My C++ places each `{` on a separate line and the Java does not, so the brace-only lines add to the C++ totals.
+> - **Executable:** the class files for Java (MapReduce has three: the job, `Map` and `Reduce`) and the executables built on CSSMPI for C++.
+> - **Boilerplate %:** the percentage of LoC holding a construct from the handout's list for that library. A matched statement counts all of its lines, and a lone `{` after a matched statement is counted with it. For MPI (C++), the length and character messages, `string buffer(...)` and the append are considered manual serialization, and `MPI_Abort` is counted with the other MPI calls.
+> - **CCN:** the largest per-function count of 1 plus each `if`, `for`, `while`, `case`, `catch`, `&&`, `||` and `?:`, which is the rule lizard uses. lizard 1.26.0 produces the same four maxima.
+
+{{< include bench/results/tables/programmability.md >}}
+
+## 4. Discussion
+
+### 4.1 Which Library Performed Fastest? Why?
+
+> C++ MPI had the fastest running times, at 0.083s on four nodes and 0.209s on one node. Without the additional overhead (such as JVMs or HDFS), each process could read its files directly from the shared home directory. The map operation represented virtually all of the processing load, and the reduce operation took less than 0.01s.
+
+### 4.2 Which Library Performed Slowest? Why?
+
+> YARN on a single node was the slowest. It took about 150s for both Hadoop Streaming and MapReduce. The long total time was primarily due to start-up and wait times: only about 15 to 17% of the map task time was spent on the CPU (measured on four nodes).
+
+### 4.3 YARN versus MPI? Factors that made one slower?
+
+> MPI beats YARN. On four nodes, MPI was 150x to 600x faster than YARN. One factor that contributes to YARN's inefficiency is the fixed cost associated with each task (container and JVM) - every job needs 169 containers and JVMs. MPI only pays to start one process per rank, once, and requires very little communication.
+
+### 4.4 Java versus C++? Factors that made one slower?
+
+> When the code runs directly, C++ is faster. mpiJava took 2.9 times as long as C++ MPI on one node (0.605s against 0.209s), and its start-up was also longer (0.34s to 0.43s, against 0.22s to 0.32s for C++ MPI), since it starts one JVM per rank. Under Hadoop, Java MapReduce executed faster than Hadoop Streaming (5.66s against 13.32s in Single mode). Hadoop Streaming puts a process boundary between Hadoop's task and my mapper and reducer, so the data has to pass through the standard input and output streams.
+
+### 4.5 Programmability
+
+> Hadoop Streaming required the least boilerplate code (1.4%), needing no more than basic environment variables and standard input/output programming. Java MapReduce required the most boilerplate code (37.0%), with additional classes (Hadoop API types) and job setup. C++ MPI and mpiJava had the highest cyclomatic complexity number (CCN), 13, since the map, reduce and message passing steps were combined into a single function.
+>
+> Given this, I cannot draw a strong conclusion, other than that I would not choose Java MapReduce. The boilerplate in C++ MPI is manageable and mostly sits in one place, and I like the speed MPI offers, so I lean towards it. Writing almost no boilerplate for Hadoop Streaming is appealing, but I would only use it for a job that makes heavy use of HDFS and of Hadoop sorting the keys before the reducer.
+
+## 5. Lab 3
+
+> Both lab programs were run on CSSMPI in YARN mode with `workers4` (cssmpi12 to cssmpi15), using the course scripts: `./compile.sh` followed by `./all.sh workers` for Lab 3a, and `make` followed by `./all.sh workers` for Lab 3b. Each snapshot includes the build output, the lines showing the job's progress, the timing lines printed by `run.sh`, and the final output file. Counter blocks and Hadoop's INFO messages about configuration are removed, and my login has been replaced with `USER`.
+
+### 5.1 Lab 3a: `WordCount.java`
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+$ ./compile.sh
+added manifest
+adding: WordCount$Map.class(in = 1761) (out= 784)(deflated 55%)
+adding: WordCount$Reduce.class(in = 1741) (out= 749)(deflated 56%)
+adding: WordCount.class(in = 1521) (out= 849)(deflated 44%)
+
+$ ./all.sh workers
+...
+start time =============================
+1794782241.171223053
+INFO mapreduce.Job: Running job: job_1794782225979_0001
+INFO mapreduce.Job: Job job_1794782225979_0001 running in uber mode : false
+INFO mapreduce.Job:  map 0% reduce 0%
+INFO mapreduce.Job:  map 100% reduce 0%
+INFO mapreduce.Job:  map 100% reduce 100%
+INFO mapreduce.Job: Job job_1794782225979_0001 completed successfully
+                Launched map tasks=2
+                Launched reduce tasks=1
+...
+end time ===============================
+1794782261.806737658
+Bye     1
+Goodbye 1
+Hadoop  2
+Hello   2
+World   2
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 5.2 Lab 3b: `mapper.cpp` and `reducer.cpp`
+
+> The input `test.txt` holds `apple banana apple`.
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+$ make
+g++ -O3 -o wordcount wordcount.cpp
+g++ -O3 -o mapper mapper.cpp
+g++ -O3 -o reducer reducer.cpp
+
+$ ./all.sh workers
+...
+start time =============================
+1794782348.151370322
+INFO mapreduce.Job: Running job: job_1794782332620_0001
+INFO mapreduce.Job: Job job_1794782332620_0001 running in uber mode : false
+INFO mapreduce.Job:  map 0% reduce 0%
+INFO mapreduce.Job:  map 100% reduce 0%
+INFO mapreduce.Job:  map 100% reduce 100%
+INFO mapreduce.Job: Job job_1794782332620_0001 completed successfully
+                Launched map tasks=3
+                Launched reduce tasks=1
+...
+INFO streaming.StreamJob: Output directory: /user/USER/outputs
+end time ===============================
+1794782369.241824015
+apple   2
+banana  1
+```
+
+```{=latex}
+\end{quote}
+```
+
+> Each job took about 21 seconds between the timing lines (20.64s for Lab 3a and 21.09s for Lab 3b) with input limited to just a few words. This is the same fixed YARN cost that dominates the Program 3 runs.
+
+```{=latex}
+\newpage
+```
+
+## Appendix A: Amdahl's Law Calculation {#sec-amdahl}
+
+> Amdahl's law predicts the speedup on $N$ processors when a fraction $s$ of the run must stay serial and the rest divides evenly:
+>
+> $$S(N) = \frac{1}{s + \frac{1 - s}{N}}$$
+>
+> **C++ MPI.** Only the map divides across ranks; the directory listing, sort and reduce do not. On 1 rank the map takes 0.20656s of 0.20913s (@tbl-mpi-phases), leaving 0.00257s serial:
+>
+> $$s = \frac{T_{\text{serial}}}{T_{\text{total}}} = \frac{0.00257}{0.20913} \approx 0.0123$$
+>
+> At 4 ranks:
+>
+> $$S(4) = \frac{1}{0.0123 + \frac{0.9877}{4}} = \frac{1}{0.0123 + 0.2469} \approx 3.86$$
+>
+> With unlimited ranks the parallel term goes to zero, which sets the ceiling:
+>
+> $$S(\infty) = \frac{1}{s} \approx 81$$
+>
+> The measured speedup is 2.53. The ranks get 2.5MB to 3.1MB each, so the map alone reaches only 3.38, and run-to-run spread covers the rest (Section 3.3). Counting `mpirun` startup as serial, the wall time gives $s \approx 0.51$ and $S(4) \approx 1.57$, but the measured wall speedup is only 1.05, since startup grows from 0.22s on 1 rank to 0.32s on 4.
+>
+> **Hadoop on YARN, 1 to 4 nodes.** Only the map phase divides; Submit and Reduce take 1.48s and 2.02s of MapReduce's 149.53s on 1 node (@tbl-hadoop-phases):
+>
+> $$s = \frac{1.48 + 2.02}{149.53} \approx 0.0234$$
+>
+> $$S(4) = \frac{1}{0.0234 + \frac{0.9766}{4}} = \frac{1}{0.0234 + 0.2442} \approx 3.74$$
+>
+> Streaming gives $s \approx 0.0242$ and $S(4) \approx 3.73$, against measured speedups of 3.26 and 2.98. Amdahl's law assumes a task costs the same on 4 nodes, but 5.05 times as many tasks ran at once (Busy 3.9 to 19.7) while each took 1.56 times longer (3.33s to 5.21s). That predicts a map phase $5.05 / 1.56 \approx 3.2$ times faster, matching the measured 3.27.
