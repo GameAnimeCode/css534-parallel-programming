@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Java style for the course code. The Java extension formats with this profile
+  on save (java.format.settings.url in settings.json). It matches .clang-format:
+  2-space indents and an 80-column limit, so source listings fit the code box in
+  the PDF writeups. Settings left out keep Eclipse's built-in defaults.
+-->
+<profiles version="23">
+  <profile kind="CodeFormatterProfile" name="CSS534" version="23">
+    <setting id="org.eclipse.jdt.core.formatter.tabulation.char" value="space"/>
+    <setting id="org.eclipse.jdt.core.formatter.tabulation.size" value="2"/>
+    <setting id="org.eclipse.jdt.core.formatter.indentation.size" value="2"/>
+    <setting id="org.eclipse.jdt.core.formatter.lineSplit" value="80"/>
+    <setting id="org.eclipse.jdt.core.formatter.comment.line_length" value="80"/>
+    <!-- Wrap long declarations after "=", and reflow runs of // comments so a
+         wrapped comment does not leave one-word lines behind. -->
+    <setting id="org.eclipse.jdt.core.formatter.alignment_for_assignment" value="16"/>
+    <setting id="org.eclipse.jdt.core.formatter.join_line_comments" value="true"/>
+  </profile>
+</profiles>
