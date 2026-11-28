@@ -41,6 +41,17 @@ ENV PATH="${PATH}:${HADOOP_HOME}/bin:${HADOOP_HOME}/sbin"
 # since ENV cannot run a command.
 ENV HADOOP_CLASSPATH="${HADOOP_HOME}/etc/hadoop:${HADOOP_HOME}/share/hadoop/common/lib/*:${HADOOP_HOME}/share/hadoop/common/*:${HADOOP_HOME}/share/hadoop/hdfs:${HADOOP_HOME}/share/hadoop/hdfs/lib/*:${HADOOP_HOME}/share/hadoop/hdfs/*:${HADOOP_HOME}/share/hadoop/mapreduce/*:${HADOOP_HOME}/share/hadoop/yarn:${HADOOP_HOME}/share/hadoop/yarn/lib/*:${HADOOP_HOME}/share/hadoop/yarn/*:./"
 
+# Spark 4.0.0, the release on cssmpi (see install-spark.sh). Without a master
+# it runs in local mode: spark-submit --master local keeps the driver and
+# executor in one JVM. Only bin/ goes on PATH, as in the install doc, since
+# Spark's sbin/start-all.sh would shadow Hadoop's.
+COPY install-spark.sh /tmp/install-spark.sh
+RUN /tmp/install-spark.sh && rm /tmp/install-spark.sh
+ENV SPARK_HOME=/opt/spark-4.0.0-bin-hadoop3
+ENV PATH="${SPARK_HOME}/bin:${PATH}"
+# Pregel+ links against libhdfs, which needs libjvm.so (Pregel+ install doc).
+ENV LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:${JAVA_HOME}/lib/server:${HADOOP_HOME}/lib/native"
+
 # Install and setup Quarto to render the markdown writeups to PDF.
 ARG QUARTO_VERSION=1.10.19
 USER root

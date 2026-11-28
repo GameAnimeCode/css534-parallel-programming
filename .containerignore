@@ -6,3 +6,4 @@
 !assignments/*/cluster/hostfile
 !.devcontainer/install-java-hadoop.sh
 !assignments/a3-invertedindex-hadoop-mpi/cluster/hadoop
+!.devcontainer/install-spark.sh
