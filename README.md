@@ -10,6 +10,7 @@ Each assignment is a folder with C++ or Java code and a writeup. Writeups are Ma
 - [a1-tsp-openmp](assignments/a1-tsp-openmp)
 - [a2-wave2d-mpi](assignments/a2-wave2d-mpi)
 - [a3-invertedindex-hadoop-mpi](assignments/a3-invertedindex-hadoop-mpi)
+- [a4-shortestpath-spark-pregel](assignments/a4-shortestpath-spark-pregel)
 <!-- assignments:end -->
 
 ## Layout

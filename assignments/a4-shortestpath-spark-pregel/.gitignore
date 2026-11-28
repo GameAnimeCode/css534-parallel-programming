@@ -1,0 +1,21 @@
+# Handouts from the professor. Kept locally, not published. (PDFs are
+# ignored for every assignment in the top-level .gitignore.)
+*.docx
+*.pptx
+# Course dataset for local runs, and the links to it in each code folder.
+data/
+graph.txt
+# Build outputs, at any depth: Java classes and jars (google-collections-1.0.jar
+# included, it comes from cssmpi), and the Pregel+ executables.
+*.class
+*.jar
+src/pregel/*/run
+# make's built-in %: %.sh rule turns all.sh into this when "all" is the goal.
+src/pregel/*/all
+# Pregel+ output that run.sh copies back from HDFS, and Spark's scratch.
+src/pregel/*/output/
+spark-warehouse/
+metastore_db/
+derby.log
+# Run and build logs. Run logs contain cssmpi paths with the NetID.
+*.log
