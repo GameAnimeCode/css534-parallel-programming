@@ -17,7 +17,8 @@
   },
   "C_Cpp.default.includePath": [
     "${workspaceFolder}/**",
-    "/usr/apps/mpich121-x86_64/include"
+    "/usr/apps/mpich121-x86_64/include",
+    "/opt/hadoop-3.4.1/include"
   ],
   "java.project.referencedLibraries": [
     "/opt/hadoop-3.4.1/share/hadoop/common/*.jar",
@@ -25,7 +26,8 @@
     "/opt/hadoop-3.4.1/share/hadoop/hdfs/*.jar",
     "/opt/hadoop-3.4.1/share/hadoop/mapreduce/*.jar",
     "/opt/hadoop-3.4.1/share/hadoop/yarn/*.jar",
-    "assignments/a3-invertedindex-hadoop-mpi/src/java/lib/*.jar"
+    "assignments/a3-invertedindex-hadoop-mpi/src/java/lib/*.jar",
+    "/opt/spark-4.0.0-bin-hadoop3/jars/*.jar"
   ],
   "java.compile.nullAnalysis.mode": "automatic"
 }
