@@ -1,0 +1,46 @@
+# Four containers that stand in for cssmpi12..15: node1 is the Hadoop and
+# Spark master and MPI rank 0, and node1..node4 all run a DataNode and a Spark
+# worker. Start them with cluster.sh, which builds the base images and sets
+# CSS534_HOST_WORKSPACE (the repository's path on the host) for the bind
+# mount below. The repository is at /workspace in every node, the same path
+# as in the devcontainer.
+#
+# Uses its own project, container names, and network, so it can run next to
+# the Program 2 and 3 clusters. The hostnames are the same (node1..node4).
+name: css534-a4
+
+x-node: &node
+  # Built by `cluster.sh up` from Dockerfile with the repository root as the
+  # context. Not built here: podman-compose would build it once per service.
+  image: localhost/css534-a4-node
+  # 4 CPUs of quota per node, like the cssmpi YARN vcores setting. Spark still
+  # sees every host CPU, so pick cores with --total-executor-cores.
+  cpus: 4
+  shm_size: 1g
+  security_opt:
+    - label=disable
+  volumes:
+    - ${CSS534_HOST_WORKSPACE}:/workspace
+  networks:
+    - hadoop
+
+services:
+  node1:
+    <<: *node
+    container_name: css534-a4-node1
+    hostname: node1
+  node2:
+    <<: *node
+    container_name: css534-a4-node2
+    hostname: node2
+  node3:
+    <<: *node
+    container_name: css534-a4-node3
+    hostname: node3
+  node4:
+    <<: *node
+    container_name: css534-a4-node4
+    hostname: node4
+
+networks:
+  hadoop: {}

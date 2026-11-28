@@ -1,0 +1,5 @@
+#!/bin/sh
+# Local cluster stand-in for cssmpi's CSSmpdboot. The nodes run MPICH2 with
+# the hydra launcher, which needs no mpd ring: mpiexec reads the node list
+# from HYDRA_HOST_FILE and starts the ranks over SSH.
+echo "CSSmpdboot: no mpd ring on the local cluster, hydra uses ${HYDRA_HOST_FILE:-/etc/mpi/hostfile}"

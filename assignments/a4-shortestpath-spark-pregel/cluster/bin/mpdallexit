@@ -1,0 +1,4 @@
+#!/bin/sh
+# Local cluster stand-in for cssmpi's mpdallexit. hydra starts no mpd ring, so
+# there is nothing to stop.
+:
