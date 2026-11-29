@@ -15,6 +15,7 @@ RUN dnf config-manager addrepo --from-repofile https://cli.github.com/packages/r
   openssh-clients rsync bc which \
   docker podman podman-compose \
   wget gnupg curl git \
+  openssl3-libs \
   zsh tmux vim powerline powerline-fonts tmux-powerline vim-powerline && \
   dnf clean all
 
