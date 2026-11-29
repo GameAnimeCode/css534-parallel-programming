@@ -2,12 +2,7 @@ import org.apache.spark.SparkConf;
 import org.apache.spark.api.java.JavaRDD;
 import org.apache.spark.api.java.JavaPairRDD;
 import org.apache.spark.api.java.JavaSparkContext;
-import org.apache.spark.api.java.function.*;
-import java.util.Arrays;
-import java.util.Iterator;
-import java.util.LinkedList;
 import java.util.List;
-import java.util.Queue;
 import java.util.ArrayList;
 import scala.Tuple2;
 
@@ -44,8 +39,8 @@ public final class ShortestPath {
             p.split(",")[0], Integer.parseInt(p.split(",")[1]));
         neighbors.add(t);
       }
-      // Set the default distance and prev distance to MAX_VALUE for easier
-      // computation
+      // Only the source starts ACTIVE at distance 0. Every other vertex starts
+      // INACTIVE at MAX_VALUE, and prev starts at MAX_VALUE for all.
       String status = start.equals(curr) ? "ACTIVE" : "INACTIVE";
       Integer distance = start.equals(curr) ? 0 : Integer.MAX_VALUE;
       Data d = new Data(neighbors, distance, Integer.MAX_VALUE, status);
@@ -67,10 +62,8 @@ public final class ShortestPath {
                 var data = new Data(null, dist, Integer.MAX_VALUE, "INACTIVE");
                 list.add(new Tuple2<String, Data>(neighbor._1(), data));
               }
-              list.add(vertex);
-            } else {
-              list.add(vertex);
             }
+            list.add(vertex);
             return list.iterator();
           });
 
@@ -104,10 +97,6 @@ public final class ShortestPath {
 
         return new Data(value.neighbors, value.distance, prev, status);
       });
-
-      // Just for debugging. Erase the following code for your submission.
-      // network.foreach(t -> { System.err.println("NEWW: Vertex:" + t._1() + "
-      // Data:" + t._2()); });
     }
     long endTime = System.currentTimeMillis();
     System.err.println("Stop Timer: " + endTime);
@@ -116,5 +105,6 @@ public final class ShortestPath {
     destList = network.filter(t -> t._1().equals(end)).collect();
     System.err.println("from " + start + " to " + end + " takes distance = "
         + destList.get(0)._2().distance);
+    jsc.close();
   }
 }
