@@ -146,7 +146,7 @@ public:
   virtual SPVertex_pregel *toVertex(char *line)
   {
     char *pch;
-    pch = strtok(line, "\t");
+    pch = strtok(line, "=");
     SPVertex_pregel *v = new SPVertex_pregel;
     int id = atoi(pch);
     v->id = id;
@@ -158,10 +158,11 @@ public:
       v->value().dist = DBL_MAX;
       v->vote_to_halt();
     }
-    while (pch = strtok(NULL, " "))
+    while ((pch = strtok(NULL, ",;")) != NULL)
     {
       int nb = atoi(pch);
-      double len = 1;
+      pch = strtok(NULL, ",;");
+      double len = atof(pch);
       SPEdge_pregel edge = {len, nb};
       v->value().edges.push_back(edge);
     }
