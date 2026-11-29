@@ -26,7 +26,8 @@
   "C_Cpp.default.includePath": [
     "${workspaceFolder}/**",
     "/usr/apps/mpich121-x86_64/include",
-    "/opt/hadoop-3.4.1/include"
+    "/opt/hadoop-3.4.1/include",
+    "${workspaceFolder}/assignments/a4-shortestpath-spark-pregel/src/pregel/system/basic"
   ],
   "java.project.referencedLibraries": [
     "/opt/hadoop-3.4.1/share/hadoop/common/*.jar",
