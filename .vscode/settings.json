@@ -18,7 +18,10 @@
   "[java]": {
     "editor.rulers": [
       80
-    ]
+    ],
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false
   },
   "C_Cpp.default.includePath": [
     "${workspaceFolder}/**",
