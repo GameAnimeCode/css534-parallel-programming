@@ -5,6 +5,12 @@ FROM registry.fedoraproject.org/fedora:44
 RUN groupadd --gid 1000 vscode && \
   useradd --uid 1000 --gid 1000 -m -s /bin/bash vscode
 
+# Passwordless sudo for vscode, so small tools can be added without a rebuild.
+RUN dnf install -y sudo && dnf clean all && \
+  echo 'vscode ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/vscode && \
+  chmod 0440 /etc/sudoers.d/vscode && \
+  visudo -cf /etc/sudoers.d/vscode
+
 # Install Dev Tools, Container CLI clients, and the C++/Java/MPI toolchains
 RUN dnf config-manager addrepo --from-repofile https://cli.github.com/packages/rpm/gh-cli.repo && \
   dnf update -y && \
