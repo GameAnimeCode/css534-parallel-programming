@@ -18,7 +18,9 @@ public final class ShortestPath {
     SparkConf conf =
         new SparkConf().setAppName("BFS-based Shortest Path Search");
     JavaSparkContext jsc = new JavaSparkContext(conf);
-    JavaRDD<String> lines = jsc.textFile(inputFile);
+    // Add partition per executor core, so every core gets a task.
+    int partitions = conf.getInt("spark.cores.max", jsc.defaultParallelism());
+    JavaRDD<String> lines = jsc.textFile(inputFile, partitions);
 
     String start = args[1];
     String end = args[2];
