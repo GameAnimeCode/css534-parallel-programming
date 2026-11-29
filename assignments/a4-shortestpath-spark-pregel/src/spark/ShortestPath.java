@@ -40,15 +40,15 @@ public final class ShortestPath {
       List<Tuple2<String, Integer>> neighbors =
           new ArrayList<Tuple2<String, Integer>>();
       for (String p : pairs) {
-        Tuple2<String, Integer> t = new Tuple2<String, Integer>(p.split(",")[0],
-            Integer.parseInt(p.split(",")[1]));
+        Tuple2<String, Integer> t = new Tuple2<String, Integer>(
+            p.split(",")[0], Integer.parseInt(p.split(",")[1]));
         neighbors.add(t);
       }
-      // Set the default distance and prev distance to MAX_VALUE for eaiser
+      // Set the default distance and prev distance to MAX_VALUE for easier
       // computation
       String status = start.equals(curr) ? "ACTIVE" : "INACTIVE";
-      Data d =
-          new Data(neighbors, Integer.MAX_VALUE, Integer.MAX_VALUE, status);
+      Integer distance = start.equals(curr) ? 0 : Integer.MAX_VALUE;
+      Data d = new Data(neighbors, distance, Integer.MAX_VALUE, status);
       return new Tuple2<>(curr, d);
     });
 
@@ -62,7 +62,12 @@ public final class ShortestPath {
             // vertex itself back to the list. Return all the list items.
             List<Tuple2<String, Data>> list = new ArrayList<>();
             if (vertex._2().status.equals("ACTIVE")) {
-              // WORK 1: Your logic here!!
+              for (var neighbor : vertex._2().neighbors) {
+                var dist = vertex._2().distance + neighbor._2();
+                var data = new Data(null, dist, Integer.MAX_VALUE, "INACTIVE");
+                list.add(new Tuple2<String, Data>(neighbor._1(), data));
+              }
+              list.add(vertex);
             } else {
               list.add(vertex);
             }
@@ -74,18 +79,30 @@ public final class ShortestPath {
         // update this vertex’ Data attribute.
         int k1Distance = k1.distance;
         int k2Distance = k2.distance;
-        List<Tuple2<String, Integer>> k1neighbors = k1.distance;
-        List<Tuple2<String, Integer>> k2neighbors = k2.distance;
-        // WORK 2: depending on k1Distance and k2Distance, choose either
-        // k1neighbors or k2neighbors, return new Data (...);
+        List<Tuple2<String, Integer>> k1neighbors = k1.neighbors;
+        List<Tuple2<String, Integer>> k2neighbors = k2.neighbors;
+
+        var dist = Math.min(k2Distance, k1Distance);
+        var neighbors = k1neighbors.isEmpty() ? k2neighbors : k1neighbors;
+        var prev = k1neighbors.isEmpty() ? k2.prev : k1.prev;
+        var status = k1neighbors.isEmpty() ? k2.status : k1.status;
+
+        return new Data(neighbors, dist, prev, status);
       });
 
       network = network.mapValues(value -> {
         // If a vertex’ new distance is shorter than prev, activate this vertex
         // status and replace prev with the new distance.
-        // WORK 3: Your logic here!!
 
-        return new Data(value.neighbors, distance, newPrev, newStatus);
+        var status = "INACTIVE";
+        var prev = value.prev;
+
+        if (value.distance < value.prev) {
+          status = "ACTIVE";
+          prev = value.distance;
+        }
+
+        return new Data(value.neighbors, value.distance, prev, status);
       });
 
       // Just for debugging. Erase the following code for your submission.
