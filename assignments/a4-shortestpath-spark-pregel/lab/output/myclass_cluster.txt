@@ -1,0 +1,126 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/29 10:58:16 INFO SparkContext: Running Spark version 4.0.0
+26/11/29 10:58:16 INFO SparkContext: OS info Linux, 5.14.0-687.31.1.el9_8.x86_64, amd64
+26/11/29 10:58:16 INFO SparkContext: Java version 17.0.20
+26/11/29 10:58:17 INFO ResourceUtils: ==============================================================
+26/11/29 10:58:17 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/29 10:58:17 INFO ResourceUtils: ==============================================================
+26/11/29 10:58:17 INFO SparkContext: Submitted application: My Driver
+26/11/29 10:58:17 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/29 10:58:17 INFO ResourceProfile: Limiting resource is cpu
+26/11/29 10:58:17 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/29 10:58:17 INFO SecurityManager: Changing view acls to: USER
+26/11/29 10:58:17 INFO SecurityManager: Changing modify acls to: USER
+26/11/29 10:58:17 INFO SecurityManager: Changing view acls groups to: USER
+26/11/29 10:58:17 INFO SecurityManager: Changing modify acls groups to: USER
+26/11/29 10:58:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: USER groups with view permissions: EMPTY; users with modify permissions: USER; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/29 10:58:17 INFO Utils: Successfully started service 'sparkDriver' on port 58425.
+26/11/29 10:58:17 INFO SparkEnv: Registering MapOutputTracker
+26/11/29 10:58:17 INFO SparkEnv: Registering BlockManagerMaster
+26/11/29 10:58:17 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/29 10:58:17 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/29 10:58:17 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/29 10:58:17 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-d567b0c4-84f6-4acd-9748-6a4e16ef04f9
+26/11/29 10:58:17 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/29 10:58:17 INFO JettyUtils: Start Jetty 0.0.0.0:58424 for SparkUI
+26/11/29 10:58:17 INFO Utils: Successfully started service 'SparkUI' on port 58424.
+26/11/29 10:58:18 INFO SparkContext: Added JAR file:~css534/programming/Spark/MyClass.jar at spark://cssmpi12:58425/jars/MyClass.jar with timestamp 1795978696970
+26/11/29 10:58:18 INFO SecurityManager: Changing view acls to: USER
+26/11/29 10:58:18 INFO SecurityManager: Changing modify acls to: USER
+26/11/29 10:58:18 INFO SecurityManager: Changing view acls groups to: USER
+26/11/29 10:58:18 INFO SecurityManager: Changing modify acls groups to: USER
+26/11/29 10:58:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: USER groups with view permissions: EMPTY; users with modify permissions: USER; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://cssmpi12.uwb.edu:58420...
+26/11/29 10:58:18 INFO TransportClientFactory: Successfully created connection to cssmpi12.uwb.edu/cssmpi12:58420 after 26 ms (0 ms spent in bootstraps)
+26/11/29 10:58:18 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261129105818-0000
+26/11/29 10:58:18 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 58426.
+26/11/29 10:58:18 INFO NettyBlockTransferService: Server created on cssmpi12:58426
+26/11/29 10:58:18 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/29 10:58:18 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, cssmpi12, 58426, None)
+26/11/29 10:58:18 INFO BlockManagerMasterEndpoint: Registering block manager cssmpi12:58426 with 434.4 MiB RAM, BlockManagerId(driver, cssmpi12, 58426, None)
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261129105818-0000/0 on worker-20261129105802-cssmpi15-58422 (cssmpi15:58422) with 10 core(s)
+26/11/29 10:58:18 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, cssmpi12, 58426, None)
+26/11/29 10:58:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/0 on hostPort cssmpi15:58422 with 10 core(s), 1024.0 MiB RAM
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261129105818-0000/1 on worker-20261129105802-cssmpi12-58422 (cssmpi12:58422) with 10 core(s)
+26/11/29 10:58:18 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, cssmpi12, 58426, None)
+26/11/29 10:58:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/1 on hostPort cssmpi12:58422 with 10 core(s), 1024.0 MiB RAM
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261129105818-0000/2 on worker-20261129105801-cssmpi14-58422 (cssmpi14:58422) with 10 core(s)
+26/11/29 10:58:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/2 on hostPort cssmpi14:58422 with 10 core(s), 1024.0 MiB RAM
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261129105818-0000/3 on worker-20261129105801-cssmpi13-58422 (cssmpi13:58422) with 10 core(s)
+26/11/29 10:58:18 INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/3 on hostPort cssmpi13:58422 with 10 core(s), 1024.0 MiB RAM
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261129105818-0000/3 is now RUNNING
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261129105818-0000/0 is now RUNNING
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261129105818-0000/2 is now RUNNING
+26/11/29 10:58:18 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/11/29 10:58:18 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261129105818-0000/1 is now RUNNING
+26/11/29 10:58:19 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/29 10:58:19 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 242.3 KiB, free 434.2 MiB)
+26/11/29 10:58:19 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.9 KiB, free 434.1 MiB)
+26/11/29 10:58:19 INFO SparkContext: Created broadcast 0 from textFile at MyClass.java:16
+26/11/29 10:58:19 INFO FileInputFormat: Total input files to process : 1
+26/11/29 10:58:19 INFO SparkContext: Starting job: count at MyClass.java:22
+26/11/29 10:58:19 INFO DAGScheduler: Got job 0 (count at MyClass.java:22) with 2 output partitions
+26/11/29 10:58:19 INFO DAGScheduler: Final stage: ResultStage 0 (count at MyClass.java:22)
+26/11/29 10:58:19 INFO DAGScheduler: Parents of final stage: List()
+26/11/29 10:58:19 INFO DAGScheduler: Missing parents: List()
+26/11/29 10:58:19 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at flatMap at MyClass.java:22), which has no missing parents
+26/11/29 10:58:19 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 5.8 KiB, free 434.1 MiB)
+26/11/29 10:58:19 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 3.2 KiB, free 434.1 MiB)
+26/11/29 10:58:19 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1676
+26/11/29 10:58:19 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at flatMap at MyClass.java:22) (first 15 tasks are for partitions Vector(0, 1))
+26/11/29 10:58:19 INFO TaskSchedulerImpl: Adding task set 0.0 with 2 tasks resource profile 0
+26/11/29 10:58:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (cssmpi15:42486) with ID 0, ResourceProfileId 0
+26/11/29 10:58:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (cssmpi14:42666) with ID 2, ResourceProfileId 0
+26/11/29 10:58:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (cssmpi13:52284) with ID 3, ResourceProfileId 0
+26/11/29 10:58:20 INFO BlockManagerMasterEndpoint: Registering block manager cssmpi15:58426 with 434.4 MiB RAM, BlockManagerId(0, cssmpi15, 58426, None)
+26/11/29 10:58:20 INFO BlockManagerMasterEndpoint: Registering block manager cssmpi14:58426 with 434.4 MiB RAM, BlockManagerId(2, cssmpi14, 58426, None)
+26/11/29 10:58:20 INFO BlockManagerMasterEndpoint: Registering block manager cssmpi13:58426 with 434.4 MiB RAM, BlockManagerId(3, cssmpi13, 58426, None)
+26/11/29 10:58:21 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (cssmpi15,executor 0, partition 0, PROCESS_LOCAL, 9863 bytes) 
+26/11/29 10:58:21 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (cssmpi15,executor 0, partition 1, PROCESS_LOCAL, 9863 bytes) 
+26/11/29 10:58:21 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (cssmpi12:44798) with ID 1, ResourceProfileId 0
+26/11/29 10:58:21 INFO BlockManagerMasterEndpoint: Registering block manager cssmpi12:58427 with 434.4 MiB RAM, BlockManagerId(1, cssmpi12, 58427, None)
+26/11/29 10:58:21 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 580 ms on cssmpi15 (executor 0) (1/2)
+26/11/29 10:58:21 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 606 ms on cssmpi15 (executor 0) (2/2)
+26/11/29 10:58:21 INFO TaskSchedulerImpl: Removed TaskSet 0.0 whose tasks have all completed, from pool 
+26/11/29 10:58:21 INFO DAGScheduler: ResultStage 0 (count at MyClass.java:22) finished in 2273 ms
+26/11/29 10:58:21 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/29 10:58:21 INFO TaskSchedulerImpl: Canceling stage 0
+26/11/29 10:58:21 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/11/29 10:58:21 INFO DAGScheduler: Job 0 finished: count at MyClass.java:22, took 2332.893009 ms
+#words = 11
+26/11/29 10:58:21 INFO SparkContext: Starting job: max at MyClass.java:23
+26/11/29 10:58:21 INFO DAGScheduler: Got job 1 (max at MyClass.java:23) with 2 output partitions
+26/11/29 10:58:21 INFO DAGScheduler: Final stage: ResultStage 1 (max at MyClass.java:23)
+26/11/29 10:58:21 INFO DAGScheduler: Parents of final stage: List()
+26/11/29 10:58:21 INFO DAGScheduler: Missing parents: List()
+26/11/29 10:58:21 INFO DAGScheduler: Submitting ResultStage 1 (ParallelCollectionRDD[2] at parallelize at MyClass.java:18), which has no missing parents
+26/11/29 10:58:21 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 3.3 KiB, free 434.1 MiB)
+26/11/29 10:58:21 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 1968.0 B, free 434.1 MiB)
+26/11/29 10:58:21 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1676
+26/11/29 10:58:21 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 1 (ParallelCollectionRDD[2] at parallelize at MyClass.java:18) (first 15 tasks are for partitions Vector(0, 1))
+26/11/29 10:58:21 INFO TaskSchedulerImpl: Adding task set 1.0 with 2 tasks resource profile 0
+26/11/29 10:58:21 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 2) (cssmpi13,executor 3, partition 0, PROCESS_LOCAL, 9890 bytes) 
+26/11/29 10:58:21 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 3) (cssmpi14,executor 2, partition 1, PROCESS_LOCAL, 9895 bytes) 
+26/11/29 10:58:22 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 2) in 327 ms on cssmpi13 (executor 3) (1/2)
+26/11/29 10:58:22 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 3) in 326 ms on cssmpi14 (executor 2) (2/2)
+26/11/29 10:58:22 INFO TaskSchedulerImpl: Removed TaskSet 1.0 whose tasks have all completed, from pool 
+26/11/29 10:58:22 INFO DAGScheduler: ResultStage 1 (max at MyClass.java:23) finished in 341 ms
+26/11/29 10:58:22 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/29 10:58:22 INFO TaskSchedulerImpl: Canceling stage 1
+26/11/29 10:58:22 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/11/29 10:58:22 INFO DAGScheduler: Job 1 finished: max at MyClass.java:23, took 348.884212 ms
+max = 5
+26/11/29 10:58:22 INFO SparkContext: SparkContext is stopping with exitCode 0 from stop at MyClass.java:25.
+26/11/29 10:58:22 INFO SparkUI: Stopped Spark web UI at http://cssmpi12:58424
+26/11/29 10:58:22 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/11/29 10:58:22 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/11/29 10:58:22 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/11/29 10:58:22 INFO MemoryStore: MemoryStore cleared
+26/11/29 10:58:22 INFO BlockManager: BlockManager stopped
+26/11/29 10:58:22 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/11/29 10:58:22 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/11/29 10:58:22 INFO SparkContext: Successfully stopped SparkContext
+26/11/29 10:58:22 INFO ShutdownHookManager: Shutdown hook called
+26/11/29 10:58:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-aee3de13-3fa1-4210-be87-e24ec2c24ea7
+26/11/29 10:58:22 INFO ShutdownHookManager: Deleting directory /tmp/spark-f09901cb-9b69-4b13-b1ea-12bda1adf143
