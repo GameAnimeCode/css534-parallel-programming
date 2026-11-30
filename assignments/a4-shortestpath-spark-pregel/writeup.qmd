@@ -23,7 +23,7 @@ filters:
 % Name, last name, ID, and email are NOT set here. scripts/build-writeup.sh
 % injects them at build time from .local/student.env, so they stay out of git.
 \newcommand{\courseName}{CSS 534: Parallel Programming in Grid and Cloud}
-\newcommand{\dueDate}{Month DD, YYYY}
+\newcommand{\dueDate}{November 30, 2026}
 \newcommand{\asgTitle}{Program 4: Shortest-Path Search with Spark and Pregel+}
 \newcommand{\codeRepo}{\url{https://github.com/GameAnimeCode/css534-parallel-programming}}
 
@@ -37,15 +37,402 @@ filters:
 \end{center}
 ```
 
-Start your introduction or response here.
 
-## Section heading
+## 0. Abstract
 
-Body text. Code and results go here, for example:
+> The program finds the shortest path between two vertices of a weighted 3000-vertex graph with a breadth-first search; done with Spark and Pregel+. The Spark (Java) version repeats three RDD transformations until none of the vertices change. The Pregel+ (C++) version runs the course's `sssp` program on MPI with HDFS; changing only `toVertex()` to read the graph's `id=neighbor,weight;...` format. Both are timed on CSSMPI-12 to CSSMPI-17 at 1 to 6 nodes. Spark's result was a distance of 41 from vertex 0 to 1500, and Pregel+ result was 44 from vertex 2 to 1500.
+>
+> Spark's best time was 60.3s, on 6 nodes with 2 cores each. That is 2.82x faster than its own single-core time of 169.9s and 5.65x faster than the professor's 340.686s. The majority of the gain came from reading the input into one partition per core; where the template's 2 partitions only reached 1.52x. Pregel+ took 1.606s on 1 node and 1.434s on 2 nodes, a speedup of 1.12x.
+
+## 1. Parallelization Strategy
+
+### 1.1 Spark
+
+> The graph is read into RDD with `jsc.textFile(inputFile, partitions)`, and `mapToPair` turns each line into a `(vertex ID, Data)` pair. `Data` holds the neighbor list with its weights, the `distance`, `prev`, and `status`. The source vertices begin with `ACTIVE` and a distance of 0. Every other vertex is set to `INACTIVE` and `Integer.MAX_VALUE` respectively, with `prev` set to `Integer.MAX_VALUE`.
+>
+> Each round of the `while` loop performs three transformations (@fig-rounds, top). `flatMapToPair` emits one pair per neighbor of every `ACTIVE` vertex, with their distance plus the edge weight. `reduceByKey` then merges every pair for the same vertex; taking the smaller distance and maintaining `neighbors`, `prev`, and `status` from whichever side has neighbors. `mapValues` sets a vertex to `ACTIVE` again, only when its distance is smaller than `prev`, it then sets `prev` to that distance. The loop ends once `filter(...).count()` returns zero `ACTIVE` vertices.
+>
+> Spark executes one task per partition in each stage, and `reduceByKey` shuffles key-value pairs so that all pairs belonging to the same vertex land in the same partition. Because the 21MB `graph.txt` fits within a single 32MB local block, the template's default `textFile(inputFile)` call (which requests a minimum of `min(defaultParallelism, 2)` partitions) always produced only 2 partitions. As a result, every stage ran just 2 tasks while the remaining cores sat idle. To utilize all available cores, I explicitly pass `spark.cores.max` as the partition count, ensuring each core receives one task. The RDDs are intentionally left uncached; see Section 3.3 for the rationale.
+
+### 1.2 Pregel+
+
+> Pregel+ keeps each vertex on one worker and calls `compute()` on the vertices that are active or have messages in each superstep (@fig-rounds, bottom). `run.cpp` sets the source vertex to 2. I only changed `toVertex()`, which now splits the line at `=` for the ID and then reads `neighbor,weight` pairs separated by `;`, using `strtok` with `",;"` and `atof` for the weight. The source starts at distance 0. Every other vertex starts at `DBL_MAX` and calls `vote_to_halt()`, so only the source runs in the first superstep.
+>
+> `compute()` is provided code... In superstep 1, the source sends its distance plus the edge length to each neighbor. After that, a vertex takes the smallest distance among its messages, and if it is shorter than its own, it stores it with the sender and sends that to its neighbors. Every vertex then votes to halt, and a new message wakes it up. The combiner keeps only the smallest message, per target vertex, before the messages leave a worker. Finally, the run ends when no vertex is active and no message is in transit.
+
+![One Spark round and one Pregel+ superstep](figures/bfs-rounds.drawio.svg){#fig-rounds width=100% fig-pos="H"}
+
+## 2. Source Code
+
+### 2.1 `ShortestPath.java`
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```java
+{{< include src/spark/ShortestPath.java >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 2.2 `toVertex()` in `pregel_app_sssp.h`
+
+> `toVertex()` is the only function I changed; the rest of the Pregel+ code is the provided copy.
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
 
 ```cpp
-#pragma omp parallel for reduction(+ : sum)
-for (int i = 0; i < n; i++) {
-  sum += data[i];
+virtual SPVertex_pregel *toVertex(char *line)
+{
+  char *pch;
+  pch = strtok(line, "=");
+  SPVertex_pregel *v = new SPVertex_pregel;
+  int id = atoi(pch);
+  v->id = id;
+  v->value().from = -1;
+  if (id == src)
+    v->value().dist = 0;
+  else
+  {
+    v->value().dist = DBL_MAX;
+    v->vote_to_halt();
+  }
+  while ((pch = strtok(NULL, ",;")) != NULL)
+  {
+    int nb = atoi(pch);
+    pch = strtok(NULL, ",;");
+    double len = atof(pch);
+    SPEdge_pregel edge = {len, nb};
+    v->value().edges.push_back(edge);
+  }
+  return v;
 }
 ```
+
+```{=latex}
+\end{quote}
+```
+
+## 3. Execution Output
+
+```{=latex}
+\begin{quote}\vspace{-15pt}
+```
+
+::: {.callout-note title="Use of AI"}
+I used AI to generate the benchmark scripts in `bench/`, which build the Spark variants tested here, run both programs, and check the distance from every run based on my code and instructions. I then ran these scripts on CSSMPI to collect the data and compile it into the tables and charts shown below.
+:::
+
+```{=latex}
+\end{quote}
+```
+
+> The bench ran on CSSMPI-12 through CSSMPI-17, with CSSMPI-12 as the Spark master and the HDFS NameNode. CSSMPI-12 has an Intel Xeon Platinum 8358P and the other five have a Xeon Gold 6248, each with 5 physical cores and 2 hyperthreads per core. I used Spark 4.0.0 in standalone mode, Hadoop 3.4.1 for HDFS, MPICH2 1.2.1p1 and Java 17, and built with the course's `sp_compile.sh` and Pregel+ `Makefile`. The raw logs are in `bench/results/` (on GitHub), with `USER` in place of my login name.
+>
+> For Spark, the workers file listed the first N hosts from CSSMPI-12 up, and the cluster was restarted for each node count. With `--total-executor-cores` equal to N, the master gives each node one core, and with 2N, two. For Pregel+, each run copied `workersN` over `workers`, reformatted HDFS and ran `./run.sh N`, as `all.sh` does. The mpd ring holds all six hosts in the order CSSMPI-12, 17, 16, 15, 14, 13, so the N ranks ran on the first N hosts of that order.
+
+### 3.1 Output Comparison
+
+> @tbl-verify lists the distance each run produced. The first run, with 1 node and 1 core, to 6 nodes and 12 cores, from `bench/results/logs/`:
+
+{{< include bench/results/tables/verify.md >}}
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+{{< include bench/results/snapshots/spark_n1_c1.txt >}}
+```
+
+```text
+{{< include bench/results/snapshots/spark_n6_c12.txt >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+> The first Pregel+ run on 6 nodes, with the middle supersteps cut and only vertex 1500 of the output:
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+{{< include bench/results/snapshots/pregel_n6.txt >}}
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 3.2 Spark Performance Table
+
+> @tbl-spark comes from the handout's Step 2 table. Each cell is the program's `Elapsed time` result, which covers the loop (excluding the Spark startup), and the associated speedup. Since CSSMPI is shared, each cell shows the median of its runs with the mean beside it. A single Spark run takes 1 to 6 minutes, so only 4 runs each were done. `vs. 340.686s` is the speedup measure the professor set for grading (via email and handout). @fig-spark plots my speedups beside the professor's from the handout.
+
+{{< include bench/results/tables/spark_matrix.md >}}
+
+::: {#fig-spark fig-pos="H"}
+
+```{=latex}
+\pgfplotstableread[col sep=comma]{bench/results/summary/spark_matrix.csv}\sparktable
+\begin{tikzpicture}
+\begin{axis}[width=0.9\linewidth, height=5.5cm, xlabel={Computing nodes}, ylabel={Speedup}, xtick={1,...,6},
+  xmin=0.7, xmax=6.3, ymin=0, grid=major, grid style={gray!25}, unbounded coords=discard,
+  tick label style={font=\footnotesize}, label style={font=\small},
+  legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=2}]
+  \addplot[seriesA, line width=1.5pt, mark=*, mark size=2.5pt] table[x=nodes, y expr={\thisrow{per}==1 ? \thisrow{speedup} : nan}]{\sparktable};
+  \addplot[seriesB, line width=1.5pt, mark=square*, mark size=2.5pt] table[x=nodes, y expr={\thisrow{per}==2 ? \thisrow{speedup} : nan}]{\sparktable};
+  \addplot[seriesA, line width=1.5pt, dashed, mark=*, mark size=2.5pt, mark options={solid, fill=white}] table[x=nodes, y expr={\thisrow{per}==1 ? \thisrow{prof_speedup} : nan}]{\sparktable};
+  \addplot[seriesB, line width=1.5pt, dashed, mark=square*, mark size=2.5pt, mark options={solid, fill=white}] table[x=nodes, y expr={\thisrow{per}==2 ? \thisrow{prof_speedup} : nan}]{\sparktable};
+  \legend{Mine 1 core/node, Mine 2 cores/node, Prof. 1 core/node, Prof. 2 cores/node}
+\end{axis}
+\end{tikzpicture}
+```
+
+Spark speedup over each program's own 1-core time.
+
+:::
+
+> My best time was 60.3s on 6 nodes with 2 cores each, with a speedup of 2.82x against my single-core time and 5.65x against the professor's 340.686s. From my own single-core time, every row from 4 cores up passes 1.7x. A second core per node always helped but never doubled the speed; on 6 nodes it cut 71.0s to 60.3s. With the same number of cores, spreading them over more nodes was a little faster, 83.9s on 4 nodes with 1 core against 90.9s on 2 nodes with 2 cores. The gains shrink past 6 cores, where doubling to 12 only took 74.8s down to 60.3s. The professor's speedup stays between 1.54 and 1.58 from 2 nodes on, apart from 1.747 on 5 nodes, while mine keeps rising up to 6 nodes.
+>
+> The single-core row already reads 2.006 against 340.686s, so much of the "vs. 340.686s" column comes from the machines rather than my code. The professor's own jar took 168.2s on 1 core in my sessions.
+
+### 3.3 Partitions and Caching
+
+> I considered two different approaches to increasing the parallelization speedup: the partition count from Section 1.1, and caching. Caching keeps each round's RDD in executor memory, so the next round reads it from memory instead of recomputing it from the previous round's shuffle output. To test both, I timed four versions in the same sessions as @tbl-spark, on 1 node with 1 core and on 6 nodes with 12 cores (@tbl-variants). "Original read" is the template's `textFile(inputFile)` (before the partition change). "Cache" adds `.cache()` to the first `mapToPair` and to each round's `mapValues`, and after the loop condition's `count()` has built the new round, the previous one is removed with `unpersist()`. Speedup divides each version's single-core time by its 12-core time, and "vs. 169.9s" divides the final program's single-core time, 169.9s, by the version's 12-core time.
+
+{{< include bench/results/tables/spark_variants.md >}}
+
+{{< include bench/results/tables/spark_cache.md >}}
+
+> @tbl-cache counts two kinds of lines in the executors' logs: "Not enough space to cache", where a partition did not fit in the storage memory and was not cached, and spills, where `reduceByKey` wrote part of its map to disk. An executor has 1G, and Spark gives about 434MiB of it to storage and execution together.
+>
+> Partitions made the difference on 12 cores: 60.3s against 108.8s for the original read. On 1 core the two were within 3% of each other (169.9s and 165.1s), since one core runs the tasks one after another either way.
+>
+> Caching made every version slower. Cache misses cannot explain why on 1 core, the Cache took 246.6s versus 165.1s, since there were no cache misses. The cost of storing vertices and edge neighbor lists for each iteration in java objects, along with no cache, caused spark to read the prior iterations shuffling output rather than recalculate the values (which is what this algorithm does). In addition, in the worst-case scenario of using one core and having multiple partitions, the total computation time was 358.2 seconds. When you have only a single partition, each cached object holds all the data in your graph, which causes a memory problem. So when running this application, the program experienced both the overhead of the cache and was experiencing 40 cache misses and 19 spills; however, the actual reason that the data was being recalculated was because the data needed to be calculated. On 12 cores the same version had no misses and was still 31% slower than partitions alone (79.1s versus 60.3s). Its speedup of 4.53 only looks high because its single-core time is so slow.
+
+{{< include bench/results/tables/spark_partitions.md >}}
+
+> @tbl-partitions compares a single partition per core to two partitions for use with 6 nodes. The results show that using one partition per core is significantly faster than two; 71.0 seconds compared to 125.2 seconds on 6 processors, and 60.3 seconds compared to 84.4 seconds on 12 processors. This is because as each stage runs one task per partition, scheduling two partitions per core forces the driver to schedule twice as many tasks each time it schedules them (i.e., for every task scheduled at some previous time), and the driver will have four times the amount of data to be shuffled on the same number of processor.
+
+### 3.4 Where the Spark Time Goes
+
+> A timed copy of the final program prints one line per round with the number of `ACTIVE` vertices, which the loop condition already counts, so the copy adds no Spark action. These runs also wrote Spark's event log, from which @tbl-rounds sums the jobs and tasks inside the program's timer. "First" is the time to the first round's count, which includes reading and parsing the file. "Round" is the median time of one round after that. "In jobs" is the time Spark jobs were running, "Tasks" is the summed run time of all tasks, and "GC" and "Fetch" are the garbage collection time and the time tasks waited for shuffle data, both summed over the tasks. The event log adds work, so these runs are not in @tbl-spark.
+
+{{< include bench/results/tables/spark_rounds.md >}}
+
+::: {#fig-rounds-time fig-pos="H"}
+
+```{=latex}
+\pgfplotstableread[col sep=comma]{bench/results/summary/spark_rounds.csv}\roundtable
+\begin{tikzpicture}
+\begin{axis}[width=0.9\linewidth, height=5cm, xlabel={Round}, ylabel={Time (s)}, ymin=0, xmin=0,
+  grid=major, grid style={gray!25}, unbounded coords=jump, tick label style={font=\footnotesize},
+  label style={font=\small}, legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=2}]
+  \addplot[seriesA, line width=1.5pt, mark=*, mark size=2pt] table[x=round, y=c1]{\roundtable};
+  \addplot[seriesB, line width=1.5pt, mark=square*, mark size=2pt] table[x=round, y=c12]{\roundtable};
+  \legend{1 core, 12 cores}
+\end{axis}
+\end{tikzpicture}
+```
+
+Median time of each round.
+
+:::
+
+> Round times for both runs were approximately 20 rounds each. Round duration did not correlate well with numbers of `ACTIVE` vertices on any core. On 1 core, round 2 used 436 `ACTIVE` vertices for 7.97 seconds, while round 3 was run using 2,948 `ACTIVE` vertices and ran in 8.86s; at this point we were down to just four `ACTIVE` vertices (round 19). The reason for this is that there are approximately 3000 vertices to map, shuffle, and reduce each round, plus their neighbor lists. Thus we have moved approximatly 20MB of shuffle data each round or about 395.5MB total. Using 12 cores decreased our average round time by almost half, reducing it from 8.22s to an approximate 2.6s per round (a 3.1x increase in performance).
+>
+> On 12 cores, Spark jobs accounted for 57.8s of the 58.5s total runtime, indicating less than a second of driver overhead between jobs, and no task stalled waiting on a shuffle fetch. However, tasks utilized only 456.5s of the 693.6s (12 × 57.8s) of available core-time, leaving cores idle for roughly a third of each job. Furthermore, cumulative task time grew from 160.9s on 1 core to 456.5s on 12 cores, with garbage collection time rising from 13.8s to 45.1s.
+
+### 3.5 Pregel+ Performance Table
+
+> @tbl-pregel comes from the handout's Step 4 table, with the medians of 5 runs per node count and the speedup over my own 1-node Total. Load, Communication, Computation and Dump are the times rank 0 reports. Pregel+ starts the computation timer before the first superstep, so Computation already contains Communication. The handout's Total still adds all four columns, as its rows show (2 nodes: 0.563562 + 0.021180 + 0.511442 + 0.163883 = 1.260067), so mine does the same to keep the columns comparable.
+
+{{< include bench/results/tables/pregel.md >}}
+
+::: {#fig-pregel fig-pos="H"}
+
+```{=latex}
+\pgfplotstableread[col sep=comma]{bench/results/summary/pregel.csv}\pregeltable
+\begin{tikzpicture}
+\begin{axis}[ybar stacked, bar width=14pt, width=0.85\linewidth, height=5.5cm, xlabel={Computing nodes},
+  ylabel={Median time (s)}, xtick={1,...,6}, xmin=0.4, xmax=6.6, ymin=0, grid=major, grid style={gray!25},
+  unbounded coords=discard, tick label style={font=\footnotesize}, label style={font=\small}, area legend,
+  legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=-1}]
+  \addplot[fill=gray!50] table[x=nodes, y=load]{\pregeltable};
+  \addplot[fill=blue!45] table[x=nodes, y=comp]{\pregeltable};
+  \addplot[fill=orange!70] table[x=nodes, y=dump]{\pregeltable};
+  \legend{Load, Computation, Dump}
+\end{axis}
+\end{tikzpicture}
+```
+
+Pregel+ time by phase.
+
+:::
+
+{{< include bench/results/tables/pregel_extra.md >}}
+
+> My best was 1.120x on 2 nodes (1.434s), short of the 1.3 target and of the professor's 1.342 on 5 nodes. Computation shrank as nodes were added, from 1.000s on 1 node to 0.340s on 5. Load grew from 0.471s to 0.818s over the same range and Dump from 0.142s to 0.264s, which kept the Total between 1.43s and 1.54s from 2 to 5 nodes. On 6 nodes, Communication jumped to 0.310s and the Total to 2.068s. Every run took 19 supersteps, and the message count grew from 46,673 on 1 node to 237,329 on 6, since the combiner only merges messages for the same vertex on the same worker.
+>
+> Load grows because Pregel+ hands out the input one whole file per worker. With a single `graph.txt`, one worker reads and parses the whole graph and then sends each vertex to the worker that owns it.
+>
+> To check whether the hosts mattered, I later ran Pregel+ once on 1 and 2 nodes on five other pairs of hosts (`bench/results/pregel_hosts.txt`). They gave 1.21x to 1.29x, against 1.09x for a repeat on the bench's hosts in the same hour. Single shot runs do not settle the question, but the bench's placement may cost part of the speedup.
+
+## 4. Discussion
+
+### 4.1 Spark Programmability (1a)
+
+> Using `lizard` we get a cyclomatic completxity value of 12, a few of them are results of lambdas. Branch counting doesn't indicate, in my opinion, whether or not code is easy to follow or understand. A branch count of 12, I believe, is however the upper limit of what most static analyzers default to. I think its a good tool to handle deep nesting, but if the branching is pretty flat, then I would say it could be a poor tool to use to gauge complexity.
+>
+> In the case of `ShortestPath.java` the lambda's are short and simple enough to comprehend. I would say all the boiler plate to setup and ingest data is the bulk of the mess. All of these items can be properly broken up to make the code easier to reason about - but again, its pretty short and potentially unecessary.
+>
+> Contending with immutablel RDDs while implementing BFS is probably the largest cognitive load. We must first re-emit each vertex so its neighbors survive into the next step. Then we have to distinguis a real record from incoming distances. Finally, we have to carry around `prev` since RDDs can't be updated in place.
+
+### 4.2 Spark Parallel Performance (1b)
+
+> Sparks performance was outstanding~ish; when parallelized, it ran 2.82x faster on 12 cores than on a single core (169.9s down to 60.3s). The speedups followed Amdahl's law, but not what it perdicted. Only 2.6% of the run is serial and this predicts 9.34x on 12 cores, this leaves ~30% to be gained. There may be further modifications that can be made to the code to close this gap and thus could be a fault of the current program. I also could not use caching effectively, resulting in all the verticies having to be shuffled every round. I believe Spark probably has that potential, but it would require more time to close the gap on Amdahl's prediction.
+
+### 4.3 Pregel+ Programmability (2a)
+
+> Using `lizard`, I got a cyclomatic complexity of 6 for `compute()` (where the main logic is happening) and 3 for `toVertex()` which is the part I modified (which is just the ingest engine of the graph). The orthagonal function here keeps everything focused and easy to reason about. This is partly due to the framework doing a lot of the heavy lifting (message delivery, keeping vertex state between supersteps, walkin verticies, and termination). Verticies are mutable and stay put here as well. All of this leads to fairly simpler code and less complexity.
+
+### 4.4 Pregel+ Parallel Performance (2b)
+
+> Pregel+ performance was almost nothing. When Pregel+ was run on two nodes, it had the maximum performance of 1.12x. However, as additional nodes were added, the amount of performance gained decreased (in fact, I lost performance by a factor of .78 on six nodes). This is an absolute contradiction to Amdahl's Law and contradicts all other laws. The reasons for this are numerous: Worker load grows as each vertex has to be sent to its respective node. Each node writes its own HDFS file. Dump times are doubled due to the need to write to disk twice. Messages increase due to the fact that the combiner can only merge vertices withing the same node. Given that there is only about one second of actual "real" work in this example, the increasing cost associated with growth will out-weigh the expected savings of additional nodes.
+
+### 4.5 Why Pregel+ Ran Faster (3)
+
+> 1. **Data Movement:** from immutable RDDs to mutable in-place vertex state, Pregel+ is superior. Immutable RDDs force a full rebuild and shuffle of the graph every round - Pregel+ keeps verticies in place and sends a tiny message. Spark creates new objects and does garbage collection every round as well and that can not compete with an in-place vertex state.
+>
+> 2. **Framework Work:** Spark's cost per round is the same regardless of how many verticies are active, where Pregel+'s cost follows the active verticies.
+
+## 5. Lab 4
+
+### 5.1 pySpark
+
+> I ran the install doc's step 2 commands in `pyspark` on CSSMPI-12 against `sample.txt`, the course's sample file.
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+>>> document = sc.textFile("sample.txt")
+>>> len( document.flatMap( lambda s: s.split( ) ).collect( ) )
+11
+>>> numbers = sc.parallelize( [0, 1, 2, 3, 4, 5] )
+>>> numbers.max( )
+5
+>>> quit( )
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 5.2 `MyClass`
+
+> I ran the course's `MyClass.jar` from the class directory, first in local mode with `--master local[2]` on CSSMPI-12, from `lab/output/myclass_local.txt` without the date and time:
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+INFO SparkContext: Submitted application: My Driver
+INFO Executor: Starting executor ID driver on host cssmpi12
+INFO SparkContext: Starting job: count at MyClass.java:22
+INFO DAGScheduler: Job 0 finished: count at MyClass.java:22, took 448.681737 ms
+#words = 11
+INFO SparkContext: Starting job: max at MyClass.java:23
+INFO DAGScheduler: Job 1 finished: max at MyClass.java:23, took 44.309625 ms
+max = 5
+```
+
+```{=latex}
+\end{quote}
+```
+
+> `lab/output/myclass_cluster.txt` is the same jar on the 4-worker cluster that JavaSparkPi uses below:
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+INFO SparkContext: Submitted application: My Driver
+INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261129105818-0000
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/0
+    on hostPort cssmpi15:58422 with 10 core(s), 1024.0 MiB RAM
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/1
+    on hostPort cssmpi12:58422 with 10 core(s), 1024.0 MiB RAM
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/2
+    on hostPort cssmpi14:58422 with 10 core(s), 1024.0 MiB RAM
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261129105818-0000/3
+    on hostPort cssmpi13:58422 with 10 core(s), 1024.0 MiB RAM
+INFO SparkContext: Starting job: count at MyClass.java:22
+INFO DAGScheduler: Job 0 finished: count at MyClass.java:22, took 2332.893009 ms
+#words = 11
+INFO SparkContext: Starting job: max at MyClass.java:23
+INFO DAGScheduler: Job 1 finished: max at MyClass.java:23, took 348.884212 ms
+max = 5
+```
+
+```{=latex}
+\end{quote}
+```
+
+### 5.3 JavaSparkPi on the Cluster
+
+> `JavaSparkPi` with 10 slices on the 4-worker cluster, CSSMPI-12 to CSSMPI-15, from `lab/output/sparkpi_cluster.txt` without the date and time. Each worker got one executor with 10 cores and 1G, and the 10 tasks ran in one stage. The master's web UI in @fig-spark-ui shows the four workers and the finished application.
+
+```{=latex}
+\begin{quote}\fontsize{8}{10}\selectfont
+```
+
+```text
+INFO SparkContext: Submitted application: JavaSparkPi
+INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261128205216-0000
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261128205216-0000/0
+    on hostPort cssmpi15:58422 with 10 core(s), 1024.0 MiB RAM
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261128205216-0000/1
+    on hostPort cssmpi14:58422 with 10 core(s), 1024.0 MiB RAM
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261128205216-0000/2
+    on hostPort cssmpi13:58422 with 10 core(s), 1024.0 MiB RAM
+INFO StandaloneSchedulerBackend: Granted executor ID app-20261128205216-0000/3
+    on hostPort cssmpi12:58422 with 10 core(s), 1024.0 MiB RAM
+INFO SparkContext: Starting job: reduce at JavaSparkPi.java:56
+INFO DAGScheduler: Submitting 10 missing tasks from ResultStage 0
+    (MapPartitionsRDD[1] at map at JavaSparkPi.java:52)
+INFO DAGScheduler: Job 0 finished: reduce at JavaSparkPi.java:56, took 2072.187378 ms
+Pi is roughly 3.144152
+```
+
+```{=latex}
+\end{quote}
+```
+
+![Spark master web UI after the JavaSparkPi run](lab/output/spark_ui_cluster.png){#fig-spark-ui width=100% fig-pos="H"}
+
+```{=latex}
+\newpage
+```
+
+## Appendix A: Amdahl's Law Calculation {#sec-amdahl}
+
+> Amdahl's law predicts the speedup on $N$ processors when a fraction $s$ of the run must stay serial and the rest divides evenly:
+>
+> $$S(N) = \frac{1}{s + \frac{1 - s}{N}}$$
+
+{{< include bench/results/tables/amdahl_spark.md >}}
+
+{{< include bench/results/tables/amdahl_pregel.md >}}
+
