@@ -1,0 +1,162 @@
+21:45:56 phase setup start
+21:46:01 setup done
+21:46:01 phase build start
+21:46:11 build done
+21:46:11 phase pregel start
+21:48:01 pregel n=1 r=1 total=1.596793 wall=3.612 dist=44.0 setup=57s exit=0
+21:49:55 pregel n=2 r=1 total=1.469343 wall=5.741 dist=44.0 setup=58s exit=0
+21:51:50 pregel n=3 r=1 total=1.886429 wall=5.76 dist=44.0 setup=58s exit=0
+21:53:45 pregel n=4 r=1 total=1.517635 wall=5.069 dist=44.0 setup=60s exit=0
+21:55:41 pregel n=5 r=1 total=1.515158 wall=4.942 dist=44.0 setup=61s exit=0
+21:57:39 pregel n=6 r=1 total=2.067824 wall=5.433 dist=44.0 setup=62s exit=0
+21:59:33 pregel n=2 r=2 total=1.434191 wall=5.217 dist=44.0 setup=59s exit=0
+22:01:29 pregel n=3 r=2 total=1.874753 wall=5.965 dist=44.0 setup=59s exit=0
+22:03:26 pregel n=4 r=2 total=1.506986 wall=5.549 dist=44.0 setup=61s exit=0
+22:05:24 pregel n=5 r=2 total=1.590886 wall=5.378 dist=44.0 setup=61s exit=0
+22:07:21 pregel n=6 r=2 total=2.022 wall=5.271 dist=44.0 setup=62s exit=0
+22:09:13 pregel n=1 r=2 total=1.716749 wall=3.745 dist=44.0 setup=59s exit=0
+22:11:10 pregel n=3 r=3 total=1.544462 wall=5.56 dist=44.0 setup=61s exit=0
+22:13:03 pregel n=4 r=3 total=1.32839 wall=4.842 dist=44.0 setup=59s exit=0
+22:14:56 pregel n=5 r=3 total=1.398496 wall=4.887 dist=44.0 setup=59s exit=0
+22:16:56 pregel n=6 r=3 total=2.140264 wall=5.292 dist=44.0 setup=65s exit=0
+22:18:45 pregel n=1 r=3 total=1.606206 wall=3.58 dist=44.0 setup=57s exit=0
+22:20:38 pregel n=2 r=3 total=1.360166 wall=5.326 dist=44.0 setup=58s exit=0
+22:22:32 pregel n=4 r=4 total=1.533682 wall=5.478 dist=44.0 setup=59s exit=0
+22:24:26 pregel n=5 r=4 total=1.538663 wall=5.06 dist=44.0 setup=59s exit=0
+22:26:22 pregel n=6 r=4 total=2.115672 wall=5.729 dist=44.0 setup=61s exit=0
+22:28:12 pregel n=1 r=4 total=1.610844 wall=3.526 dist=44.0 setup=57s exit=0
+22:30:04 pregel n=2 r=4 total=1.390941 wall=5.389 dist=44.0 setup=57s exit=0
+22:31:58 pregel n=3 r=4 total=1.477303 wall=5.482 dist=44.0 setup=58s exit=0
+22:33:52 pregel n=5 r=5 total=1.384941 wall=4.882 dist=44.0 setup=59s exit=0
+22:35:47 pregel n=6 r=5 total=2.067688 wall=5.324 dist=44.0 setup=61s exit=0
+22:37:34 pregel n=1 r=5 total=1.602608 wall=3.519 dist=44.0 setup=56s exit=0
+22:39:27 pregel n=2 r=5 total=1.508892 wall=5.804 dist=44.0 setup=57s exit=0
+22:41:18 pregel n=3 r=5 total=1.370215 wall=5.428 dist=44.0 setup=57s exit=0
+22:43:10 pregel n=4 r=5 total=1.578711 wall=5.109 dist=44.0 setup=58s exit=0
+22:43:10 phase spark start
+22:43:10 professor's jar: found
+22:43:29 Spark up with 1 workers
+22:46:27 spark part n=1 c=1 r=1 time=170.814 wall=179 dist=41 cache_warn=0
+22:48:37 spark part n=1 c=2 r=1 time=123.287 wall=130 dist=41 cache_warn=0
+22:51:39 spark base n=1 c=1 r=1 time=173.756 wall=182 dist=41 cache_warn=0
+22:56:25 spark cache n=1 c=1 r=1 time=281.515 wall=286 dist=41 cache_warn=0
+23:02:40 spark both n=1 c=1 r=1 time=361.625 wall=374 dist=41 cache_warn=40
+23:05:35 spark x_iters n=1 c=1 r=1 time=165.924 wall=174 dist=41 cache_warn=0
+23:08:33 spark prof n=1 c=1 r=1 time=170.393 wall=178 dist=41 cache_warn=0
+23:08:56 Spark up with 2 workers
+23:11:07 spark part n=2 c=2 r=1 time=123.554 wall=131 dist=41 cache_warn=0
+23:12:48 spark part n=2 c=4 r=1 time=93.703 wall=100 dist=41 cache_warn=0
+23:13:11 Spark up with 3 workers
+23:14:55 spark part n=3 c=3 r=1 time=96.212 wall=103 dist=41 cache_warn=0
+23:16:16 spark part n=3 c=6 r=1 time=74.092 wall=80 dist=41 cache_warn=0
+23:16:37 Spark up with 4 workers
+23:18:08 spark part n=4 c=4 r=1 time=84.24 wall=90 dist=41 cache_warn=0
+23:19:20 spark part n=4 c=8 r=1 time=66.198 wall=72 dist=41 cache_warn=0
+23:19:42 Spark up with 5 workers
+23:21:05 spark part n=5 c=5 r=1 time=76.288 wall=82 dist=41 cache_warn=0
+23:22:12 spark part n=5 c=10 r=1 time=60.185 wall=66 dist=41 cache_warn=0
+23:24:04 spark prof n=5 c=5 r=1 time=104.983 wall=111 dist=41 cache_warn=0
+23:24:28 Spark up with 6 workers
+23:25:47 spark part n=6 c=6 r=1 time=72.044 wall=78 dist=41 cache_warn=0
+23:26:55 spark part n=6 c=12 r=1 time=61.558 wall=67 dist=41 cache_warn=0
+23:28:55 spark base n=6 c=12 r=1 time=112.674 wall=119 dist=41 cache_warn=0
+23:31:39 spark cache n=6 c=12 r=1 time=158.665 wall=164 dist=41 cache_warn=1
+23:33:08 spark both n=6 c=12 r=1 time=83.571 wall=88 dist=41 cache_warn=0
+23:35:30 spark part2x n=6 c=6 r=1 time=132.438 wall=140 dist=41 cache_warn=0
+23:36:40 spark part2x n=6 c=12 r=1 time=63.491 wall=69 dist=41 cache_warn=0
+23:37:46 spark x_iters n=6 c=12 r=1 time=59.013 wall=65 dist=41 cache_warn=0
+23:39:47 spark prof n=6 c=12 r=1 time=113.74 wall=120 dist=41 cache_warn=0
+23:40:10 Spark up with 1 workers
+23:42:20 spark part n=1 c=2 r=2 time=122.557 wall=129 dist=41 cache_warn=0
+23:45:11 spark base n=1 c=1 r=2 time=163.698 wall=171 dist=41 cache_warn=0
+23:49:19 spark cache n=1 c=1 r=2 time=244.721 wall=249 dist=41 cache_warn=0
+23:55:35 spark both n=1 c=1 r=2 time=362.528 wall=375 dist=41 cache_warn=40
+23:58:48 spark x_iters n=1 c=1 r=2 time=184.126 wall=193 dist=41 cache_warn=0
+00:01:59 spark prof n=1 c=1 r=2 time=182.535 wall=191 dist=41 cache_warn=0
+00:05:12 spark part n=1 c=1 r=2 time=184.938 wall=193 dist=41 cache_warn=0
+00:05:34 Spark up with 2 workers
+00:07:20 spark part n=2 c=4 r=2 time=97.833 wall=105 dist=41 cache_warn=0
+00:09:40 spark part n=2 c=2 r=2 time=131.409 wall=140 dist=41 cache_warn=0
+00:10:04 Spark up with 3 workers
+00:11:45 spark part n=3 c=6 r=2 time=94.108 wall=101 dist=41 cache_warn=0
+00:13:43 spark part n=3 c=3 r=2 time=109.69 wall=117 dist=41 cache_warn=0
+00:14:06 Spark up with 4 workers
+00:15:40 spark part n=4 c=8 r=2 time=85.831 wall=93 dist=41 cache_warn=0
+00:17:14 spark part n=4 c=4 r=2 time=86.945 wall=93 dist=41 cache_warn=0
+00:17:36 Spark up with 5 workers
+00:18:56 spark part n=5 c=10 r=2 time=73.561 wall=80 dist=41 cache_warn=0
+00:20:52 spark prof n=5 c=5 r=2 time=108.777 wall=115 dist=41 cache_warn=0
+00:22:15 spark part n=5 c=5 r=2 time=76.822 wall=83 dist=41 cache_warn=0
+00:22:38 Spark up with 6 workers
+00:23:43 spark part n=6 c=12 r=2 time=58.718 wall=64 dist=41 cache_warn=0
+00:25:39 spark base n=6 c=12 r=2 time=108.605 wall=115 dist=41 cache_warn=0
+00:28:20 spark cache n=6 c=12 r=2 time=155.378 wall=160 dist=41 cache_warn=0
+00:29:44 spark both n=6 c=12 r=2 time=79.244 wall=84 dist=41 cache_warn=0
+00:31:08 spark part2x n=6 c=6 r=2 time=76.853 wall=83 dist=41 cache_warn=0
+00:32:23 spark part2x n=6 c=12 r=2 time=68.29 wall=74 dist=41 cache_warn=0
+00:33:31 spark x_iters n=6 c=12 r=2 time=60.07 wall=66 dist=41 cache_warn=0
+00:35:36 spark prof n=6 c=12 r=2 time=118.086 wall=125 dist=41 cache_warn=0
+00:36:51 spark part n=6 c=6 r=2 time=68.77 wall=74 dist=41 cache_warn=0
+00:37:16 Spark up with 1 workers
+00:40:07 spark base n=1 c=1 r=3 time=163.925 wall=171 dist=41 cache_warn=0
+00:44:18 spark cache n=1 c=1 r=3 time=246.002 wall=251 dist=41 cache_warn=0
+00:50:01 spark both n=1 c=1 r=3 time=332.329 wall=344 dist=41 cache_warn=40
+00:52:53 spark x_iters n=1 c=1 r=3 time=163.332 wall=171 dist=41 cache_warn=0
+00:55:45 spark prof n=1 c=1 r=3 time=164.327 wall=172 dist=41 cache_warn=0
+00:58:41 spark part n=1 c=1 r=3 time=168.917 wall=176 dist=41 cache_warn=0
+01:00:52 spark part n=1 c=2 r=3 time=124.321 wall=131 dist=41 cache_warn=0
+01:01:16 Spark up with 2 workers
+01:03:19 spark part n=2 c=2 r=3 time=115.978 wall=123 dist=41 cache_warn=0
+01:04:54 spark part n=2 c=4 r=3 time=88.008 wall=94 dist=41 cache_warn=0
+01:05:16 Spark up with 3 workers
+01:06:59 spark part n=3 c=3 r=3 time=95.761 wall=102 dist=41 cache_warn=0
+01:08:18 spark part n=3 c=6 r=3 time=73.245 wall=79 dist=41 cache_warn=0
+01:08:40 Spark up with 4 workers
+01:10:10 spark part n=4 c=4 r=3 time=83.655 wall=90 dist=41 cache_warn=0
+01:11:26 spark part n=4 c=8 r=3 time=69.454 wall=75 dist=41 cache_warn=0
+01:11:48 Spark up with 5 workers
+01:13:40 spark prof n=5 c=5 r=3 time=105.269 wall=112 dist=41 cache_warn=0
+01:15:00 spark part n=5 c=5 r=3 time=73.659 wall=80 dist=41 cache_warn=0
+01:16:11 spark part n=5 c=10 r=3 time=64.082 wall=70 dist=41 cache_warn=0
+01:16:34 Spark up with 6 workers
+01:18:29 spark base n=6 c=12 r=3 time=107.948 wall=115 dist=41 cache_warn=0
+01:21:10 spark cache n=6 c=12 r=3 time=155.857 wall=160 dist=41 cache_warn=0
+01:22:35 spark both n=6 c=12 r=3 time=78.972 wall=84 dist=41 cache_warn=0
+01:24:49 spark part2x n=6 c=6 r=3 time=125.655 wall=133 dist=41 cache_warn=0
+01:26:39 spark part2x n=6 c=12 r=3 time=102.863 wall=109 dist=41 cache_warn=0
+01:27:44 spark x_iters n=6 c=12 r=3 time=57.919 wall=64 dist=41 cache_warn=0
+01:29:40 spark prof n=6 c=12 r=3 time=108.779 wall=115 dist=41 cache_warn=0
+01:30:57 spark part n=6 c=6 r=3 time=70.026 wall=76 dist=41 cache_warn=0
+01:32:02 spark part n=6 c=12 r=3 time=58.947 wall=64 dist=41 cache_warn=0
+01:32:24 Spark up with 1 workers
+01:36:36 spark cache n=1 c=1 r=4 time=247.211 wall=252 dist=41 cache_warn=0
+01:42:42 spark both n=1 c=1 r=4 time=354.842 wall=367 dist=41 cache_warn=40
+01:45:35 spark x_iters n=1 c=1 r=4 time=164.494 wall=172 dist=41 cache_warn=0
+01:48:29 spark prof n=1 c=1 r=4 time=166.085 wall=174 dist=41 cache_warn=0
+01:51:20 spark part n=1 c=1 r=4 time=163.568 wall=171 dist=41 cache_warn=0
+01:53:28 spark part n=1 c=2 r=4 time=121.421 wall=128 dist=41 cache_warn=0
+01:56:22 spark base n=1 c=1 r=4 time=166.35 wall=174 dist=41 cache_warn=0
+01:56:45 Spark up with 2 workers
+01:58:16 spark part n=2 c=4 r=4 time=84.467 wall=91 dist=41 cache_warn=0
+02:00:16 spark part n=2 c=2 r=4 time=113.057 wall=120 dist=41 cache_warn=0
+02:00:40 Spark up with 3 workers
+02:02:02 spark part n=3 c=6 r=4 time=75.417 wall=81 dist=41 cache_warn=0
+02:03:43 spark part n=3 c=3 r=4 time=94.205 wall=100 dist=41 cache_warn=0
+02:04:05 Spark up with 4 workers
+02:05:20 spark part n=4 c=8 r=4 time=68.953 wall=74 dist=41 cache_warn=0
+02:06:49 spark part n=4 c=4 r=4 time=82.664 wall=89 dist=41 cache_warn=0
+02:07:10 Spark up with 5 workers
+02:08:31 spark part n=5 c=5 r=4 time=73.44 wall=79 dist=41 cache_warn=0
+02:09:45 spark part n=5 c=10 r=4 time=68.23 wall=74 dist=41 cache_warn=0
+02:11:51 spark prof n=5 c=5 r=4 time=118.958 wall=126 dist=41 cache_warn=0
+02:12:13 Spark up with 6 workers
+02:14:54 spark cache n=6 c=12 r=4 time=155.378 wall=160 dist=41 cache_warn=0
+02:16:16 spark both n=6 c=12 r=4 time=77.266 wall=82 dist=41 cache_warn=0
+02:18:29 spark part2x n=6 c=6 r=4 time=124.844 wall=132 dist=41 cache_warn=0
+02:20:17 spark part2x n=6 c=12 r=4 time=100.523 wall=107 dist=41 cache_warn=0
+02:21:21 spark x_iters n=6 c=12 r=4 time=56.775 wall=63 dist=41 cache_warn=0
+02:23:25 spark prof n=6 c=12 r=4 time=116.205 wall=123 dist=41 cache_warn=0
+02:24:51 spark part n=6 c=6 r=4 time=79.577 wall=86 dist=41 cache_warn=0
+02:26:03 spark part n=6 c=12 r=4 time=64.489 wall=71 dist=41 cache_warn=0
+02:28:00 spark base n=6 c=12 r=4 time=108.956 wall=117 dist=41 cache_warn=0
+02:28:06 finished: setup build pregel spark

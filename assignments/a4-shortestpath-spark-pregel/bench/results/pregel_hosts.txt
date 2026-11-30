@@ -1,0 +1,17 @@
+# One-shot Pregel+ sssp runs on other hosts, 2026-11-29, one run each.
+# Pairs: cssmpi1+2, 7+8, 13+14, 20+21, 23+24. Each: 1 node on the first host, then 2 nodes;
+# HDFS DataNodes on the run's hosts,
+# NameNode on cssmpi12. "bench" repeats the bench's setup (launch on cssmpi12, its ring and workersN).
+# Tota is Pregel+'s "Total Computational Time" (the Computation column); Total adds all four.
+10:38:02 bench n=1 launch=cssmpi12 datanodes=1 rc=0 Load=0.4820 Comm=0.0000 Tota=0.9832 Dump=0.1504  dist=44.000000 Total=1.6156
+10:39:41 bench n=2 launch=cssmpi12 datanodes=2 rc=0 Load=0.7069 Comm=0.0516 Tota=0.5573 Dump=0.1627  dist=44.000000 Total=1.4785
+10:41:17 cssmpi1 n=1 launch=cssmpi1 datanodes=1 rc=0 Load=0.5390 Comm=0.0000 Tota=1.0170 Dump=0.1684  dist=44.000000 Total=1.7244
+10:42:55 cssmpi1 n=2 launch=cssmpi1 datanodes=2 rc=0 Load=0.6749 Comm=0.0189 Tota=0.5064 Dump=0.1790  dist=44.000000 Total=1.3792
+10:44:28 cssmpi20 n=1 launch=cssmpi20 datanodes=1 rc=0 Load=0.4845 Comm=0.0000 Tota=0.8956 Dump=0.1371  dist=44.000000 Total=1.5172
+10:46:03 cssmpi20 n=2 launch=cssmpi20 datanodes=2 rc=0 Load=0.6182 Comm=0.0291 Tota=0.4340 Dump=0.1508  dist=44.000000 Total=1.2321
+10:48:27 cssmpi7 n=1 launch=cssmpi7 datanodes=1 rc=0 Load=0.4925 Comm=0.0000 Tota=0.9848 Dump=0.1639  dist=44.000000 Total=1.6412
+10:50:04 cssmpi7 n=2 launch=cssmpi7 datanodes=2 rc=0 Load=0.6531 Comm=0.0235 Tota=0.5126 Dump=0.1701  dist=44.000000 Total=1.3593
+10:51:35 cssmpi13 n=1 launch=cssmpi13 datanodes=1 rc=0 Load=0.4594 Comm=0.0000 Tota=0.8788 Dump=0.1503  dist=44.000000 Total=1.4885
+10:53:08 cssmpi13 n=2 launch=cssmpi13 datanodes=2 rc=0 Load=0.6121 Comm=0.0258 Tota=0.4490 Dump=0.1259  dist=44.000000 Total=1.2128
+10:54:40 cssmpi23 n=1 launch=cssmpi23 datanodes=1 rc=0 Load=0.4942 Comm=0.0000 Tota=0.9127 Dump=0.1374  dist=44.000000 Total=1.5443
+10:56:14 cssmpi23 n=2 launch=cssmpi23 datanodes=2 rc=0 Load=0.6183 Comm=0.0218 Tota=0.4183 Dump=0.1426  dist=44.000000 Total=1.2010

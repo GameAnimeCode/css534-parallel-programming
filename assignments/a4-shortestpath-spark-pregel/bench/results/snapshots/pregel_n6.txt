@@ -1,0 +1,23 @@
+$ ./run.sh 6    (HDFS: 6 datanodes, workers6)
+Start time = 
+1795931825.227044516
+Load Time : 0.839112 seconds
+Superstep 1 done. Time elapsed: 0.0100181 seconds
+#msgs: 883, #vadd: 0
+Superstep 2 done. Time elapsed: 0.0186291 seconds
+#msgs: 18000, #vadd: 0
+...
+Superstep 18 done. Time elapsed: 0.0129712 seconds
+#msgs: 1067, #vadd: 0
+Superstep 19 done. Time elapsed: 0.013319 seconds
+#msgs: 0, #vadd: 0
+Communication Time : 0.309214 seconds
+- Serialization Time : 0.001197 seconds
+- Transfer Time : 0.307945 seconds
+Total Computational Time : 0.735823 seconds
+Total #msgs=237329, Total #vadd=0
+Dump Time : 0.183675 seconds
+End time = 
+1795931830.660008479
+1500	44.000000 456
+exit 0

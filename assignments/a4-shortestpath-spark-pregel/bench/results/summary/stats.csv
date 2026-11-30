@@ -1,0 +1,7 @@
+key,value
+spark_runs,100
+pregel_runs,30
+checks,130
+matched,130
+spark_reps,4
+pregel_reps,5

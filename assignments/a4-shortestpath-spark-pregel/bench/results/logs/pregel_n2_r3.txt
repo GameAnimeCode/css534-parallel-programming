@@ -1,0 +1,52 @@
+$ ./run.sh 2    (HDFS: 2 datanodes, workers2)
+Start time = 
+1795933205.454872001
+Load Time : 0.691908 seconds
+Superstep 1 done. Time elapsed: 0.00332808 seconds
+#msgs: 883, #vadd: 0
+Superstep 2 done. Time elapsed: 0.0332258 seconds
+#msgs: 6000, #vadd: 0
+Superstep 3 done. Time elapsed: 0.0994699 seconds
+#msgs: 6000, #vadd: 0
+Superstep 4 done. Time elapsed: 0.0700152 seconds
+#msgs: 6000, #vadd: 0
+Superstep 5 done. Time elapsed: 0.059432 seconds
+#msgs: 6000, #vadd: 0
+Superstep 6 done. Time elapsed: 0.052408 seconds
+#msgs: 6000, #vadd: 0
+Superstep 7 done. Time elapsed: 0.058326 seconds
+#msgs: 6000, #vadd: 0
+Superstep 8 done. Time elapsed: 0.0358291 seconds
+#msgs: 6000, #vadd: 0
+Superstep 9 done. Time elapsed: 0.0248089 seconds
+#msgs: 6000, #vadd: 0
+Superstep 10 done. Time elapsed: 0.0168061 seconds
+#msgs: 6000, #vadd: 0
+Superstep 11 done. Time elapsed: 0.0113311 seconds
+#msgs: 6000, #vadd: 0
+Superstep 12 done. Time elapsed: 0.00739217 seconds
+#msgs: 6000, #vadd: 0
+Superstep 13 done. Time elapsed: 0.00485706 seconds
+#msgs: 6000, #vadd: 0
+Superstep 14 done. Time elapsed: 0.0030632 seconds
+#msgs: 5743, #vadd: 0
+Superstep 15 done. Time elapsed: 0.00236797 seconds
+#msgs: 2448, #vadd: 0
+Superstep 16 done. Time elapsed: 0.001719 seconds
+#msgs: 1979, #vadd: 0
+Superstep 17 done. Time elapsed: 0.00159001 seconds
+#msgs: 2541, #vadd: 0
+Superstep 18 done. Time elapsed: 0.00268197 seconds
+#msgs: 1067, #vadd: 0
+Superstep 19 done. Time elapsed: 0.0023911 seconds
+#msgs: 0, #vadd: 0
+Communication Time : 0.020082 seconds
+- Serialization Time : 0.000926 seconds
+- Transfer Time : 0.019145 seconds
+Total Computational Time : 0.492893 seconds
+Total #msgs=86661, Total #vadd=0
+Dump Time : 0.155283 seconds
+End time = 
+1795933210.781036886
+1500	44.000000 456
+exit 0

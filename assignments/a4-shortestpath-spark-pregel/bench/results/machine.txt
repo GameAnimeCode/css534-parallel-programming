@@ -1,0 +1,16 @@
+date: 2026-11-29 05:45 UTC
+host: cssmpi12.uwb.edu
+CPU(s):                                  10
+Model name:                              Intel(R) Xeon(R) Platinum 8358P CPU @ 2.60GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      5
+Socket(s):                               1
+kernel: 5.14.0-687.31.1.el9_8.x86_64
+java: openjdk version "17.0.20" 2026-07-21 LTS
+spark: version 4.0.0
+hadoop: Hadoop 3.4.1
+compiler: g++ (GCC) 11.5.0 20240719 (Red Hat 11.5.0-14)
+mpi: MPICH2 Version:    	1.2.1p1
+mpi: MPICH2 Device:    	ch3:nemesis
+graph: 3000
+graph: f0c5b75cfb3826cfa8c4b7ae38120c89  -

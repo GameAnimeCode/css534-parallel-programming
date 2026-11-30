@@ -1,0 +1,9 @@
+$ spark-submit --class ShortestPath --master spark://cssmpi12.uwb.edu:58420 --executor-memory 1G --total-executor-cores 4 ~/prog4/ShortestPath.jar graph.txt 0 1500
+26/11/29 00:05:38 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261129000538-0000
+26/11/29 00:05:38 INFO StandaloneSchedulerBackend: Granted executor ID app-20261129000538-0000/0 on hostPort <ip>:58422 with 2 core(s), 1024.0 MiB RAM
+26/11/29 00:05:38 INFO StandaloneSchedulerBackend: Granted executor ID app-20261129000538-0000/1 on hostPort <ip>:58422 with 2 core(s), 1024.0 MiB RAM
+Start Timer: 1795939539624
+Stop Timer: 1795939637457
+Elapsed time is: 97833
+from 0 to 1500 takes distance = 41
+exit 0
