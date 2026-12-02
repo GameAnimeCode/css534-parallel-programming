@@ -1,0 +1,3 @@
+[submodule "project/stargazing"]
+	path = project/stargazing
+	url = git@github.com:5432roy/CSS534-Stargazing.git
